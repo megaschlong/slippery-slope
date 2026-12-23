@@ -1,0 +1,119 @@
+# What people say when nothing is going on. Conditions pick the most recent news.
+=== idle_mayor
+if q_done('m15') -> idle_mayor_end
+if q_done('m08') -> idle_mayor_war
+if q_done('m02') -> idle_mayor_mid
+mayor: Welcome to Slippery Slope! If you're a voter, I agree with you.
+=== idle_mayor_mid
+mayor: I've formed a committee to look at the pink sails. They've looked. They agree they're pink.
+=== idle_mayor_war
+mayor: Our dues are up! I'd like to thank you, publicly, somewhere quiet, with nobody there.
+=== idle_mayor_end
+mayor: Peace! It's awful. Nobody needs a statement from me. I made one about soup.
+=== idle_gladys
+if flag_on('gladys_gate') -> idle_gladys_g
+gladys: I measured your shadow. It's four inches over. I'm letting it go, because I'm FUN.
+=== idle_gladys_g
+gladys: They came on Sunday. They sat on the bench. One of them had brought a cushion. ...I've ordered more cushions. Don't you DARE say anything.
+=== idle_odalys
+odalys: Special today is fondue. Special tomorrow is what's left of the fondue. Thursday, we don't discuss.
+=== idle_fennimore
+if q_done('m12') -> idle_fennimore_b
+fennimore: I've marked your essay, Abernathy. I gave it a B. I didn't read it, but it had the weight of a B.
+=== idle_fennimore_b
+fennimore: I hear you sued Death. ...I'd like you to know that I told the staff room, and somebody clapped. It was me.
+=== idle_dennis
+if flag_on('dennis_chef') -> idle_dennis_c
+dennis: Remember, kids: if a stranger offers you drugs, get his name, his number, and roughly how much.
+=== idle_dennis_c
+dennis: Try the pesto. It's street-grade.
+=== idle_bolt
+bolt: Four inches of fresh powder by nightfall. Rain by breakfast. It's a living.
+=== idle_carl
+if lucky_gone -> idle_carl_sad
+carl: Champ! Your mother's found me in contempt of the dishwasher. Three nights on the sofa, with time off for hoovering.
+=== idle_carl_sad
+carl: I left the porch light on. For Lucky. It attracts moths, and him, and he usually sets fire to one of them.
+=== idle_judge
+if lucky_gone -> idle_judge_sad
+judge: Have you eaten? That's not a question, it's an order of the court.
+=== idle_judge_sad
+judge: The law's just people deciding what they won't put up with, Moss. Go and decide.
+=== idle_crumb
+if q_done('s_crumb') -> idle_crumb_b
+crumb: I've outlived three popes and a microwave.
+=== idle_crumb_b
+crumb: I'm down to four slices. I've never been happier.
+=== idle_parker
+if flag_on('parker_waves') -> idle_parker_w
+parker: YOU HAVE NINETY SECONDS REMAINING. I WILL NOT SAY OF WHAT.
+=== idle_parker_w
+parker: I AM WAVING. THIS IS FREE OF CHARGE. IT IS CONFUSING, AND I LIKE IT.
+=== idle_goose
+goose: Honk.
+moss: You're absolutely right.
+=== idle_watts
+if flag_on('gladys_gate') -> idle_watts_g
+watts: My resting heart rate is thirty-one. Doctors call it "a cause for concern". I call it "Tuesday".
+=== idle_watts_g
+watts: We sat. On a BENCH. My watch asked me if I had died.
+=== idle_blythe
+if q_on('m03') and rep.pirate < 0 -> idle_blythe_mad
+if q_done('m13') -> idle_blythe_ally
+if susp.pirate > 50.0 -> idle_blythe_sus
+blythe: No running in the hall, no weapons on the buffet, no buffet on the weapons.
+=== idle_blythe_mad
+blythe: You've been sinking our lads. I've had to print a new rota.
+=== idle_blythe_sus
+blythe: Funny. There's a ninja ship going about with a crew of children. Small world. Small CREW.
+=== idle_blythe_ally
+blythe: Hush sent me a card. It was blank. I think it's the nicest thing he's ever said.
+=== idle_stubs
+stubs: I balanced the books once. Then somebody opened a window.
+=== idle_grievance
+grievance: Got a complaint? Take a number. The number's also a complaint.
+=== idle_hush
+if susp.ninja > 50.0 -> idle_hush_sus
+if q_done('m13') -> idle_hush_ally
+hush: You have four seconds. ...Three. ...This has been productive.
+=== idle_hush_sus
+hush: There is a leak. I have checked the taps. It is not the taps.
+=== idle_hush_ally
+hush: Captain Blythe has given me a "lunch break". I sat in a room and ate a sandwich. I was... observed. I did not hate it.
+=== idle_whisper
+whisper: I'm not here. If you need me, I'll be not here until five.
+=== idle_sam
+sam: Remember, there are no bad ideas! There are only bad employees! Hydrate!
+=== idle_delphine
+delphine: I'm working on a very private new project. It's a nine-part documentary.
+=== idle_brock
+if q_done('s_letters') -> idle_brock_b
+brock: You ever look at a gull and think, "That guy knows"?
+=== idle_brock_b
+brock: She learned to make a sandwich. It's got a middle and everything.
+=== idle_carousel
+carousel: Final call for passenger Everyone. Final call. ...I just like to say it.
+=== idle_sage
+if q_done('s_retreat') -> idle_sage_b
+sage: Let go of what no longer serves you. We have a drop box.
+=== idle_sage_b
+sage: I'm rebranding. It's just a swamp now, with towels. Honestly, the reviews are up.
+=== idle_norm
+if q_done('s_strike') -> idle_norm_b
+norm: Arr. That's nine this hour. Two to go.
+=== idle_norm_b
+norm: I said "hello" to a guest today. Off-script. I cried a bit. So did he.
+=== idle_ethel
+ethel: I'm not one to gossip, my duck. I just forward it.
+=== idle_major
+if q_done('s_fine') -> idle_major_b
+major: Don't mind me. I'll just stand here. Guarding. As usual.
+=== idle_major_b
+major: Today I was "disappointed", and then "peckish". It's exhausting. I love it.
+=== idle_fineprint
+if q_done('m12') -> idle_fineprint_b
+fineprint: Your enquiry is important to us. That's a pre-recorded message. I recorded it. I didn't mean it.
+=== idle_fineprint_b
+fineprint: He visited again on Wednesday. He brought shortbread. He tripped on the shortbread. ...I've left his drawer open.
+=== idle_skip
+skip: Ha ha! ...Sorry. Habit.

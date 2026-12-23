@@ -1,0 +1,596 @@
+# SIDE HUSTLES
+=== s_dennis_0
+dennis: Halt! Constable Dennis Plume. Drug Unit, Division. We're D.U.D.
+moss: That's not a great acronym.
+dennis: Would you children like to learn about the dangers of drugs? I've got a puppet. The puppet has a problem.
+dennis: Only... between us... the evidence locker had a "door left open by me" situation. Six bags. All over town.
+barb: How much is it worth?
+dennis: On the street? Millions. Or four dollars. I've never been on the street. I do schools, mainly.
+dennis: And if you happened to know somebody who'd want to... buy it... the puppet needs a new felt mouth, and the budget's gone.
+moss(shock): Constable, are you asking CHILDREN to help you sell DRUGS?
+dennis: I'm asking community PARTNERS to help me with a FUNDRAISER.
+? We'll find the bags. That's all we're agreeing to. -> s_dennis_yes
+? Absolutely not. -> s_dennis_no
+=== s_dennis_yes
+>> start('s_dennis')
+dennis: You're good kids. The puppet's proud of you. The puppet can't say it, on account of the mouth.
+=== s_dennis_no
+dennis: That's EXACTLY what you should say! Full marks! ...Come back if you change your mind, though. Seriously.
+=== s_dennis_1
+dennis: All six! And they smell... really good, actually.
+moss: They smell like lasagne.
+dennis: That's how they GET you.
+dennis: Now, a contact of mine at Local 404 wants a sample. A man called Stubs. Tell him Big Dennis sent you.
+barb: Are you Big Dennis?
+dennis: I'm the only Dennis. I just thought it'd help.
+=== s_dennis_2
+stubs: Big Dennis sent you? Right. In here. Quick. Let's see it.
+narrator: Stubs opens the bag, dabs a pinch on his gum, and goes very still.
+stubs(shock): Oh, that's PURE. I can't feel my... no, hang on, I can. I'm just hungry.
+moss: How do you feel?
+stubs: Italian.
+stubs: I'll take the lot. Not for me. For the Thursday lads. It's Pasta Thursday. ...Why'd I say that? What's IN this?
+=== s_dennis_3
+odalys: Bring it here. *sniff* That's oregano.
+moss: And this one?
+odalys: Parsley. That's basil. That's more oregano. This one's just lawn.
+moss(tired): He's been guarding a herb rack.
+odalys: Nineteen years that man's been raiding my kitchen. I thought he LIKED me.
+=== s_dennis_4
+moss: Constable. It's oregano. It was always oregano.
+dennis(shock): But... the big bust of '09...
+moss: That was a pizzeria.
+dennis: They were TERRIFIED.
+moss: You had a battering ram, sir.
+dennis(sad): Nineteen years. I've never even seen a drug. I've been showing kids PARSLEY. ...There's a whole generation out there that's afraid of garnish.
+? You kept everyone safe from parsley. -> s_dennis_kind
+? You could open a very good restaurant. -> s_dennis_rest
+=== s_dennis_kind
+dennis: Somebody's got to. It gets in your teeth.
+>> give('cheese')
+=== s_dennis_rest
+dennis: ...The puppet does do a good chef voice.
+>> set_flag('dennis_chef')
+
+=== s_parker_0
+parker: CITIZEN. I AM P.A.R.K.E.R. PARKING AUTHORITY ROBOT, KERBSIDE ENFORCEMENT, REVISED.
+moss: Revised from what?
+parker: I WAS DESIGNED FOR WAR. THEN THERE WAS A BUDGET.
+parker: I HAVE ISSUED EIGHT TICKETS TODAY. THEY HAVE NOT BEEN PAID. THE OFFENDERS WILL NOT RESPOND.
+moss: Who are the offenders?
+parker: A TREE. A TREE. A CLOUD. A WAVE, REPEAT OFFENDER. THE MOON. A MAN CALLED GREG. THE CONCEPT OF LOITERING. A TREE.
+? I'll contest them. All of them. Pro bono. -> s_parker_yes
+? Greg had it coming. -> s_parker_greg
+=== s_parker_yes
+>> start('s_parker')
+parker: A LEGAL CHALLENGE. MY COOLING FANS ARE... EXCITED. COLLECT THE CITATIONS. THE COURT WILL SEE YOU.
+=== s_parker_greg
+parker: GREG KNOWS WHAT HE DID. IT WAS PARALLEL. BARELY.
+? Fine, I'll take the case. -> s_parker_yes
+? Later. -> end
+=== s_parker_1
+judge: Case one. P.A.R.K.E.R. versus A Tree. How does the tree plead?
+moss: My client stands on its record. My client stands on everything, Your Honour. It's a tree.
+judge: And the wave?
+moss: Already left the scene. But it's expected to return. Roughly every nine seconds.
+judge: Dismissed. Dismissed. The moon is out of my jurisdiction until eight. Greg pays double.
+barb: What did Greg DO?
+judge(angry): Greg KNOWS.
+judge: Tell that robot it can settle the rest the old-fashioned way. If you can beat its meter round the block, I'll throw them all out.
+=== s_parker_2
+parker: YOU HAVE OUTRUN THE METER. THAT IS NOT POSSIBLE. I AM EXPERIENCING A... GAP.
+moss: It's called losing. It's alright. Everyone gets a turn.
+parker: IF I DO NOT ISSUE TICKETS, WHAT AM I FOR?
+? You could help people find spaces. -> s_parker_help
+? You could wave at people. -> s_parker_wave
+=== s_parker_help
+parker: ...THERE IS A SPACE BY THE BAKERY. IT IS A GOOD SPACE. I HAVE NEVER TOLD ANYONE. IT IS MY FAVOURITE.
+moss: Maybe tell someone.
+parker: TERRIFYING. PROCESSING. THANK YOU.
+=== s_parker_wave
+parker: LIKE THIS?
+narrator: A nine-foot arm designed for tank warfare swings gently from side to side. It takes out a street lamp.
+moss: Smaller.
+parker: LIKE THIS.
+>> set_flag('parker_waves')
+
+=== s_crumb_0
+crumb: Ahoy. Don't be alarmed. I'm a fruitcake.
+moss(shock): You're TALKING.
+crumb: I was baked in 1931. I've got more brandy in me than an admiral. After ninety years, you START talking. You run out of reasons not to.
+crumb: I've been given away forty-six times. Never opened. Never eaten. People take one look at me and think, "Who do I not like very much?"
+lucky: I'll eat you!
+crumb: You'd die, son.
+lucky: Probably!
+crumb: I only want to know one thing before I go off. And I'll never go off. WHO BAKED ME? Who made me, and did they MEAN it?
+? We'll trace you back. -> s_crumb_yes
+? This is the saddest thing I've ever smelled. -> s_crumb_smell
+=== s_crumb_smell
+crumb: That's the sultanas.
+-> s_crumb_yes
+=== s_crumb_yes
+>> start('s_crumb')
+crumb: Gladys Thornbush had me in '87. Kept a door open with me. Start there.
+=== s_crumb_1
+gladys: That cake? I was given it at a leaving do. I wasn't leaving. That's how I found out.
+moss: Who gave it to you?
+gladys: It came by post. No name, just "Best wishes" and a stain. The postmark was Isla Reply-All. I assumed it was a threat, so I put a doily on it.
+=== s_crumb_2
+ethel: Oh, HIM! He came through here eleven times. Once by accident, ten times on purpose. He broke the scales.
+ethel: The earliest label I've got is from an airport. "If undeliverable, return to Belt Four."
+moss: Belt Four. That's Lost Luggage Key.
+ethel: Give him my love. I licked his stamp, you know. In those days that meant something.
+=== s_crumb_3
+carousel: The Dense One! He was here when I arrived. We used him as a throne. Then as an anchor. Then we lost the ship. The ship sank. He did not.
+carousel: There was a tag. "Property of a gentleman who was never here."
+barb: Well, that's a ninja.
+=== s_crumb_4
+hush: ...Where did you hear about the cake.
+moss: You had it?
+hush: In 1931 this firm was not a firm. It was my grandmother, in a kitchen, being very quiet, because the baby was asleep.
+hush: She baked one cake. For her neighbour, a pirate, who had been kind to her when no one else was. She walked it over. She was too shy to knock.
+hush(sad): She left it on the step and hid in the hedge to see if he'd like it. He tripped on it. She was so embarrassed that she never came out. And that is how we became ninjas.
+moss(shock): Your entire firm is based on SOCIAL ANXIETY?
+hush: It is a very common origin for a firm.
+hush: Tell him she meant it. Tell him she meant every raisin.
+=== s_crumb_5
+moss: We found out who made you. Hush's grandmother. She baked you for a pirate who'd been kind to her.
+crumb: And... did she mean it?
+moss: Every raisin.
+narrator: The fruitcake is silent for a while. A little brandy runs down its side.
+crumb(sad): Ninety years I thought I was a joke.
+crumb: Here. Take a slice. No, go on. That's what I'm FOR.
+barb(shock): It's... it's DELICIOUS.
+gravy: HRONK. (There is weeping.)
+
+=== s_wall_0
+gladys(angry): They're BACK. And they've got a SUPPORT CAR.
+moss: I thought we beat them.
+gladys: That was a warm-up. This is the Grand Tour. Three waves. They've SHAVED THEIR LEGS.
+gladys: I need more fondue than this town has ever seen. See Odalys. Tell her it's for the wall. Tell her I'll pay in compliments.
+? We're on it. -> s_wall_yes
+? Have you considered a gate? -> s_wall_gate
+=== s_wall_gate
+gladys: It HAS a gate. I'm just not going to TELL anyone how it works.
+-> s_wall_yes
+=== s_wall_yes
+>> start('s_wall')
+=== s_wall_1
+odalys: Four hundred litres? By this afternoon? For THROWING?
+moss: Gladys says she'll pay in compliments.
+odalys: She once told me my chalet was "brave".
+odalys: Alright. I'll use the emergency cheese. Stand back. It's been ageing since before the mountain fell. It has a pulse.
+lucky: Can I stir it?
+moss: NO.
+lucky: Too late! It's really warm! It's like a hu—
+>> incident('Fondue, 400 litres, own initiative')
+moss(shock): LUCKYYYY!
+odalys: ...Two-for-one on the lunch special.
+=== s_wall_2
+moss: It's done. Watts is going home. Do you know why they wanted in?
+gladys: The road. The "segment".
+moss: There's a bench at the end of the car park. Facing the sea. They wanted to SIT DOWN, Gladys. They've been riding for nine months. Nobody would let them stop.
+gladys: ...That's my bench. That's Harold's bench. He used to cycle.
+moss: Oh.
+gladys(sad): He'd go two abreast. With himself. Talking.
+gladys: ...Sundays. They can have Sundays. Single file. And if I see ONE GEL WRAPPER—
+>> set_flag('gladys_gate')
+moss: I'll draft it up.
+
+=== s_luggage_0
+carousel: Halt! Anything to declare?
+moss: I'm a minor, I'm a lawyer, and I'm very tired.
+carousel: I too am very tired. My royal luggage is lost. On an island made ENTIRELY of lost luggage. You see the difficulty.
+carousel: Eight cases. They contain my crown jewels, my summer ermine, and a cardigan my mother knitted. I'm not fussed about the jewels.
+? We'll find them. -> s_luggage_yes
+? What do they look like? -> s_luggage_look
+=== s_luggage_look
+carousel: Black. Medium. With wheels.
+moss(tired): Of course they are.
+-> s_luggage_yes
+=== s_luggage_yes
+>> start('s_luggage')
+carousel: Beware the Duty-Free Rebels. They hold the eastern shore, and they've got perfume testers. They will ask if you want to try it. THEY WON'T WAIT FOR AN ANSWER.
+=== s_luggage_1
+carousel: My cases! This one's got the jewels, this one's got the ermine, and this one's—
+narrator: He holds up a small, lumpy, bright orange cardigan. One arm is much longer than the other.
+carousel(sad): She did it in the departure lounge. She said, "It gets cold where you're going."
+moss: Where were you going?
+carousel: Do you know, I can't remember. I think I was going home.
+? You could still go. -> s_luggage_go
+? I think you got there. -> s_luggage_there
+=== s_luggage_go
+carousel: And who'd call the flights? No. A king stays till the last bag's collected. But I might write. I might write to her.
+=== s_luggage_there
+carousel: ...You're an unusual sort of lawyer.
+>> give('juice', 2)
+
+=== s_kevin_0
+sam: Hiii! Quick one! Have you seen Kevin?
+moss: Who's Kevin?
+sam: EXACTLY! He's our top performer! We ran a hide-and-seek away day in 2016, and he's STILL WINNING. He's due six years of appraisals!
+barb: He's been hiding for six YEARS?
+sam: We've had to promote him twice. Once posthumously, to be safe.
+? We'll find him. -> s_kevin_yes
+? Maybe he quit. -> s_kevin_quit
+=== s_kevin_quit
+sam: Nobody quits! They just get quieter!
+-> s_kevin_yes
+=== s_kevin_yes
+>> start('s_kevin')
+sam: Look for shrubs. Shrubs that are a bit too good. Shrubs that BLINK.
+=== s_kevin_1
+moss: We found him. Seven times.
+sam: Seven?
+moss: They're ALL called Kevin. You hired seven Kevins, and each one thinks he's hiding from the other six.
+sam(shock): That explains the PAYROLL.
+sam: Is one of them the original Kevin?
+moss: They wouldn't say. One of them bit a gardener.
+sam: Promoted! ALL of them! Here, this was going to be Kevin's bonus. Any Kevin's.
+
+=== s_parrots_0
+stubs: You lot. Keep your voices down. We've got a parrot problem.
+moss: What sort of problem?
+stubs: We retired seven of 'em last spring. Full pension. Only a parrot never forgets, and it never shuts up. They're flying about shouting PINs.
+narrator: Somewhere overhead, a voice screeches: "FOUR-FOUR-ONE-NINE! STUBS CRIES IN THE BATH!"
+stubs(sad): They know everything.
+? We'll round them up. -> s_parrots_yes
+? DO you cry in the bath? -> s_parrots_bath
+=== s_parrots_bath
+stubs: It's the only place where nobody can tell.
+-> s_parrots_yes
+=== s_parrots_yes
+>> start('s_parrots')
+=== s_parrots_1
+stubs: That's all seven. Right, you feathery blackmailers. What do you WANT?
+narrator: "BISCUITS!" screams one. "RECOGNITION!" screams another. "TO BE HELD!" screams the third.
+barb: Honestly, same.
+stubs: ...Forty years on a shoulder. And I never asked if they were comfortable.
+moss: You could put them on the grievance committee.
+grievance: NO.
+narrator: "SECONDED!" scream seven parrots.
+
+=== s_retreat_0
+carl: Moss! Got a sec? It's Terry.
+moss: Terry from the grill?
+carl: He went on a weekend retreat. To "find himself". That was in April. I've got his leaf blower. I don't know what to say to it.
+carl: He sent a postcard. It just says "I am a river now". Terry can't even SWIM.
+? We'll bring Terry back. -> s_retreat_yes
+? Maybe he's happy. -> s_retreat_happy
+=== s_retreat_happy
+carl: He owes me forty bucks, champ. He can be happy at home.
+-> s_retreat_yes
+=== s_retreat_yes
+>> start('s_retreat')
+carl: It's east. The Bayou Retreat. Follow the smell of feet and lemongrass.
+=== s_retreat_1
+sage: Welcome, wounded travellers. I am Sage Moonwater. I sense... a briefcase.
+moss: We're looking for a man called Terry.
+sage: We have no Terrys here. We shed our names at the gate. Also our shoes, our phones and our savings.
+barb(smug): Oh, she's GOOD.
+moss: Then we'd like a refund. For the man formerly known as Terry.
+sage: A refund is just a wound that money makes. However... our crystals have drifted. If you gather six, the universe might open its accounts department.
+lucky: Ooh, is that a hot tub?
+sage: It's a Detox Vessel. Please don't bring in any electrical—
+>> incident('Detox Vessel, plus toaster')
+moss(shock): LUCKYYYY!
+sage: He has transcended!
+moss: He has NOT, he's FLOATING.
+=== s_retreat_2
+sage(tired): Okay. Alright. Time out. My name's Karen, I used to sell printers.
+moss: Where's Terry?
+sage: Third yurt. He's been the river for weeks. He's REALLY good at it. We put him on the leaflet.
+narrator: A large man in a towel lies face down on the floor, making a gentle trickling noise.
+moss: Terry? Carl's got your leaf blower.
+narrator: The trickling stops. A single, perfect tear. "...The cordless?" says Terry.
+sage: Take the refund. Take him. Honestly, he's been leaking.
+=== s_retreat_3
+carl: You found him! He's back at the grill. He's a bit... flowing. But he's back.
+carl: He taught me to breathe. Turns out I've been doing it wrong. Too often.
+carl: Proud of you, champ. Here. This was going to be the lasagne fine.
+
+=== s_strike_0
+norm: Psst. Guest. You're in with the pirates, aren't you? The REAL ones? With the dental?
+moss: Technically.
+norm: We've got nothing. No breaks. No water. The mascot costumes have had the same man in them since the park opened. We think. Nobody's looked.
+norm: I want to unionise. I've never said it out loud. My hook's shaking.
+? Solidarity, Norm. -> s_strike_yes
+? Solidarity costs extra. (Barb) -> s_strike_barb
+=== s_strike_barb
+barb: Five per cent and I'll do your placards.
+-> s_strike_yes
+=== s_strike_yes
+>> start('s_strike')
+norm: Take our complaints to Local 404. It's a big list. There's a diagram of the plank. There's a diagram of the TOILET. They're the same diagram.
+=== s_strike_1
+grievance(shock): They're made to say "arr"? By SCRIPT?
+moss: Eleven times an hour. There's a counter.
+grievance: This is the worst case of cultural misuse I've seen in thirty years. And I've been to a harbour-front wedding.
+grievance(angry): Brothers! Sisters! Gary! We're picketing a THEME PARK! Jollity will send scabs in costume. You hold the line till I get there. I'll be six to eight weeks.
+=== s_strike_2
+norm: They signed! Breaks! WATER! And look!
+narrator: Norm unscrews his hook. Underneath is a perfectly ordinary hand. He looks at it as if it's a baby bird.
+norm(sad): Hello, you.
+moss: What are you going to do with it?
+norm: I'm going to scratch my nose. With a FINGER. Like a KING.
+
+=== s_snow_0
+bolt: Whoa there! Mind the cannon. She spits.
+moss: Mr. McGurk, why are you still making snow? It's thirty-four degrees.
+bolt: Contract runs until 2061. You don't make the snow, they take the house. Simple as.
+bolt: Only the gaskets have gone. Five of 'em blew off down by the lift. No gaskets, no snow. No snow, no house. No house, no wife. She only married me for the house.
+? We'll fetch them. -> s_snow_yes
+? Who's on the other end of the contract? -> s_snow_who
+=== s_snow_who
+bolt: Also me. I was drunk. I drive a hard bargain.
+-> s_snow_yes
+=== s_snow_yes
+>> start('s_snow')
+=== s_snow_1
+bolt: Beauties! Right, I'll fire her up. But I'll need somebody to test the slope.
+lucky: ME!
+moss: I'LL do it. He's not allowed near slopes. There's an injunction. I wrote it.
+bolt: Take a canteen tray. Mind the trees, the chalets, the fountain, and the Tuesday market.
+=== s_snow_2
+bolt: How was she?
+? Powdery, with notes of terror. -> s_snow_good
+? I went through someone's kitchen. -> s_snow_kitchen
+=== s_snow_good
+bolt(sad): That's the nicest thing anyone's said about my work since the drop.
+=== s_snow_kitchen
+bolt: Aye, that's the green run. The black run goes through the bathroom.
+
+=== s_kraken_0
+goose: Honk. HONK honk. Honk honk hoooonk.
+moss: It says there's something huge south-west of town. It's been grabbing ships.
+goose: Honk.
+moss: Not sinking them. HUGGING them. The crews come back crying and wanting to phone their dads.
+goose: HONK.
+moss: It wants us to deal with it. It says there's a harbour bounty, and that it's "not scared, just busy".
+>> start('s_kraken')
+=== kraken_meet
+deborah: Oh! Visitors. Sorry. Sorry! I'm always so much. I'm Deborah.
+moss(shock): You're a KRAKEN.
+deborah: I prefer "large". Were you going to shoot at me? It's fine. People usually do.
+deborah: I only wanted to TALK to someone. I pick them up, and I say "tell me about your day", and they SCREAM. Every time! What sort of day are they HAVING?
+? How long have you felt this way? -> k_talk1
+? Have you tried putting them down first? -> k_talk2
+? Prepare to be sued AND shot. -> k_fight
+=== k_talk1
+deborah: Since 1740. There was a ship. The captain waved. I waved back. With all of them.
+moss: And then?
+deborah: ...It was a very small ship.
+-> k_talk3
+=== k_talk2
+deborah(shock): Down? But then how would they know I CARE?
+barb: Boundaries, Deborah. They're like tentacles, but for not touching people.
+-> k_talk3
+=== k_talk3
+deborah: I don't really have any friends. I've got a pen pal, but he's a lighthouse.
+? You don't need to grab people. Just wave. One arm. -> k_good
+? Join a book club. -> k_book
+? Honestly, this is a lot. -> k_fight
+=== k_good
+deborah: One arm. Just the one. Like... this?
+narrator: A tentacle the size of a church rises out of the sea and, very carefully, waves. Lucky waves back, with both hands.
+lucky: SHE'S SO NICE!
+deborah(sad): He's not SCREAMING.
+>> set_flag('kraken_friend')
+-> k_done
+=== k_book
+deborah: Would they mind that I get the books wet?
+moss: I'll write you a letter of recommendation.
+>> set_flag('kraken_friend')
+-> k_done
+=== k_done
+deborah: Here. I wrote a complaint about myself, to save everyone time. You have it. I don't think I need it now.
+>> main_kraken('talk')
+=== k_fight
+deborah(sad): Oh. No, that's fair. I'll just... I'll be hurt, then. OUT LOUD.
+>> set_flag('kraken_angry')
+moss: Lucky, what are you—
+lucky: I'm going to give her a HUG!
+>> incident('Reciprocated hug')
+moss(shock): LUCKYYYY!
+narrator: Give Deborah a broadside or three. Keep your distance from the arms.
+=== s_kraken_1
+goose: Honk?
+if flag_on('kraken_friend') -> s_kraken_1b
+moss: She's gone. We shot her. She apologised the entire time.
+goose: ...Honk.
+moss: Yeah. I feel weird about it too.
+-> end
+=== s_kraken_1b
+moss: Her name's Deborah. She's lonely. She's agreed to wave.
+goose: Honk. Honk honk.
+moss: It says she can have the outer mooring. It says... it used to be a lonely goose.
+goose(angry): HONK.
+moss: It says it did NOT say that.
+
+=== s_fine_0
+major: Oh, you're here. No, it's good. I'd only just sat down. For the first time today.
+moss: Is something wrong, Major?
+major: Nothing's wrong. I made a casserole. For my ex-wife. It's just that nobody's taken it to her. It's been here for a fortnight. It's fine.
+? We'll take it to her. -> s_fine_yes
+? Do you want to talk about it? -> s_fine_talk
+=== s_fine_talk
+major: Talk about WHAT?
+-> s_fine_yes
+=== s_fine_yes
+>> start('s_fine')
+major: Gladys Thornbush. She lives by the wall. She'll say it's dry. It IS dry. It's dry on PURPOSE.
+=== s_fine_1
+gladys: Oh, for heaven's sake. A casserole. Did he say he was "fine"?
+moss: Eleven times.
+gladys(smug): He's livid. Good. Give him this.
+narrator: She hands over a single, neatly folded napkin. On it is one word: "Lovely."
+barb(shock): Oh, that's BRUTAL.
+=== s_fine_2
+major: "Lovely"? ...LOVELY?! She used a FULL STOP!
+moss: Isn't that good?
+major(angry): It's the most vicious thing she's ever written to me! I'm perfectly calm! There are intruders on the beach, by the way. Don't trouble yourself. I'll deal with it. By myself. Like I always do.
+=== s_fine_3
+moss: They're gone. Major, how do you feel?
+major: I'm f...
+moss: Major.
+major: I'm fff...
+lucky: You can do it!
+major(sad): ...I'm a bit sad, actually.
+narrator: A flock of birds takes off. Somewhere in the fort, a door that has been stuck for eleven years swings open.
+major: Oh, that's MUCH better. That's horrible. Does everybody just walk round LIKE this?
+
+=== s_barb_0
+odalys: You. Briefcase. Your friend Barb sold me a "Founder's Tier". What have I founded?
+moss: Barb?
+barb(smug): It's a REVERSE FUNNEL OBELISK, and it's going extremely well. I just need three more people, or it falls on Odalys.
+odalys(angry): It WHAT?
+moss: Barb, that's a pyramid scheme.
+barb: Is it pyramid-shaped? Look at the brochure. It's pointy at the TOP.
+? Fine. Three people. Then we fix this. -> s_barb_yes
+? I'm telling my mum. -> s_barb_mum
+=== s_barb_mum
+barb: Your mum's Silver Tier.
+moss(shock): WHAT?
+-> s_barb_yes
+=== s_barb_yes
+>> give('brochure')
+>> start('s_barb')
+=== s_barb_1
+barb: Bolt! Do you like money? Do you like being your own boss?
+bolt: I AM my own boss. I'm a nightmare. I haven't given myself a day off since the drop.
+barb: What if you had people under you?
+bolt: There's a chalet under me. I can see right down the chimney.
+barb: Sign here.
+bolt: What's it for?
+barb: Obelisk.
+bolt: Ah, go on then. I like a landmark.
+=== s_barb_2
+dennis: Is this one of those schemes where you recruit people, and they recruit people?
+barb(smug): It's a COMMUNITY.
+dennis: I had training on this! There was a slide! I fell asleep on the slide, but I remember the font!
+moss: He's got us, Barb.
+barb: Constable. What if the puppet signs?
+dennis: ...The puppet IS over eighteen.
+=== s_barb_3
+sam: So the people at the bottom pay the people at the top, and nobody asks any questions?
+barb: Yes.
+sam: But that's just... a firm. That's what we ARE. That's our org chart!
+barb(shock): Oh my God. I've been trying to invent a job.
+sam: I'll take six. For the Kevins.
+=== s_barb_4
+odalys: Well? Where's my money?
+barb: So. We expanded across four markets, got a puppet, and hit critical mass.
+odalys: And?
+barb: And then I paid everybody back. With Sam's money. ...Ten per cent on top.
+moss(shock): You WHAT?
+barb(angry): It was an ACCIDENT. I did the maths wrong and it came out FAIR. If you tell ANYONE, I'll deny it.
+odalys: Huh. Do you want a job, kid?
+barb: Ugh. No. I want to have HAD a job.
+
+=== s_letters_0
+delphine: You. Tiny publicist. I need you to deliver a letter to Brock.
+moss: He's right there. I can see him.
+delphine: It has to be CERTIFIED. Our love has a paper trail.
+? Give it here. -> s_letters_yes
+? What does it say? -> s_letters_what
+=== s_letters_what
+delphine: "Dear Brock. I forgive you. Regards, Management."
+-> s_letters_yes
+=== s_letters_yes
+>> start('s_letters')
+=== s_letters_1
+brock: "I forgive you." For which one?
+moss: It doesn't say.
+brock: Tell her... tell her I miss the first yacht. The little one. It only had one deck. We had to be in the same room.
+moss: Do you want me to write that down?
+brock(sad): Nah. Just say it like I said it. Kind of... looking over there.
+=== s_letters_2
+moss: He says he misses the little yacht. He said it looking over there.
+delphine: Over there WHERE?
+moss: Sort of left, and sad.
+delphine(sad): ...That's his real face. He never does that one for free.
+delphine: Alright. Vow renewal. Tonight. No press.
+delphine: SOME press. Good press. And a drone.
+=== s_letters_3
+brock: That was nice. She laughed. She hasn't laughed on camera since the perfume.
+moss: So you're happy?
+brock: I'm contractually content, kid. But then when they turned the drone off... she kept holding my hand.
+narrator: Brock Harbinger looks at the sea. For the first time in years, the sea looks like it feels a bit better about it.
+brock: You keep the stamp. It's gold. I don't know what it does. Same as the marriage.
+
+=== s_goose_0
+mayor(shock): Children! Thank goodness! There's an election, and I'm losing it to the GOOSE!
+moss: When's the election?
+mayor: Whenever the goose honks! It put that in the bylaws! Nobody read the bylaws!
+mayor: Go and find out what its policies are. It's polling at ninety-one per cent, and the other nine per cent have been bitten.
+? We'll look into it. -> s_goose_yes
+? Honestly, I'd vote goose. -> s_goose_honest
+=== s_goose_honest
+mayor(sad): Everyone says that. My HUSBAND says that.
+-> s_goose_yes
+=== s_goose_yes
+>> start('s_goose')
+=== s_goose_1
+moss: Harbourmaster, what are your views on taxation?
+goose: Honk.
+moss: Healthcare?
+goose: Honk.
+moss: And what do you say to critics who claim you've got no vision for the town?
+goose(angry): HONK! Honk honk HONK! HONK.
+barb(shock): ...Wow. That was the clearest answer I've ever heard from a politician.
+goose: Honk. Honk.
+moss: Its running mate is somebody at the school. It says the man has "nothing left to lose, and a mug".
+=== s_goose_2
+moss: Sir. You're the goose's running mate?
+fennimore: It chased me into the campaign office. I thought, "Well, this is new."
+fennimore: Do you know, it's the first authority figure who's ever looked me in the eye. It then went FOR the eye. But it LOOKED.
+fennimore: It can't do the debate, though. It gets one look at a podium and tries to nest. Somebody will have to stand in for it.
+moss(tired): Do I have to honk?
+fennimore: I'm afraid it's a requirement of the role.
+=== s_goose_3
+mayor: Well. I lost a debate to a boy pretending to be a goose. I don't think I'll put that in the memoir.
+mayor: How bad is it?
+? You won. By one vote. The goose voted for you. -> s_goose_win
+? The goose won. But it's appointed you to do the work. -> s_goose_lose
+=== s_goose_win
+mayor(shock): It... voted for ME?
+moss: It says it doesn't want the job. It just wanted somebody to have to EARN it.
+=== s_goose_lose
+mayor: So I do everything, and a goose shouts at me.
+moss: Yes.
+mayor: ...That's what it was like before. Do you know, I feel much better.
+>> set_flag('goose_mayor')
+
+=== s_bounty_0
+stubs: Now that you're trusted, I've got proper work. Collections.
+stubs: Three ships that owe everyone. The Late Fee. The Final Notice. And the big one, The Sunk Cost. Nobody's ever collected from her. They just keep sending more people.
+barb: Why do they keep sending people?
+stubs: Because of all the people they already sent.
+>> start('s_bounty')
+=== s_bounty_1
+stubs: All three? I'll be honest with you, I'd already spent the bounty on your funeral flowers. They're nice. D'you want to see 'em?
+narrator: They ARE nice. The card says "Sorry about the thing we did".
+stubs: Here's the money. And a spare cannon. Gary was going to get married on it, but she said no.
+
+# ------------------------------------------------ TREASURE
+=== dig_a
+narrator: A chest! It contains gold, a deckchair, and a note: "If you're reading this, I didn't retire. I just stopped answering the phone. — Grandpa."
+barb: I've never respected anyone more.
+=== dig_b
+narrator: A chest! Inside: forty years of unclaimed overtime, and a sandwich.
+gravy: Hronk. (The sandwich is evidence. He has eaten the evidence.)
+=== dig_c
+narrator: Inside the chest is ████████, some gold, and a ██████ with a tiny little hat.
+lucky: Aw, I love those!
+=== dig_d
+narrator: The chest contains gold, and a chain letter. "Send this to nine people, or a stranger will ask you about your podcast."
+moss(shock): Bury it. BURY IT.
+=== dig_e
+narrator: A suitcase inside a suitcase inside a suitcase. In the smallest one, a fortune in tiny shampoos, and some gold.
+barb: This is the entire economy.
+=== dig_f
+narrator: The treasure is real. The sticker on the chest says "PROP: DO NOT STEAL". The gold inside it says otherwise.
+=== dig_g
+narrator: There's gold, and a card. "Oh, you found it. Well done. I'm sure you didn't need any help from ME."
+=== dig_h
+narrator: Four feet down: inner peace. It's a hip flask, an apology, and quite a lot of money.

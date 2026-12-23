@@ -1,0 +1,390 @@
+# CHAPTER ONE — Extracurricular Activities
+=== intro
+carl: Morning, champ. Big day. Field trip day. Try not to get sued.
+moss: Dad, I'm the one who does the suing.
+carl: That's my boy. Now, remember what this town used to be?
+moss(tired): A ski resort. Nine thousand feet up. Then the mountain "settled".
+carl: Settled eight thousand nine hundred and ninety-six feet. In one night. Your mother slept through it.
+moss: And everyone just... kept the ski jackets.
+carl: The season passes were non-refundable, Moss.
+narrator: And so the town of Slippery Slope became the only alpine village in the Caribbean, and nobody was willing to be the first to mention it.
+carl: Mr. Fennimore's waiting at the school. Follow the gold marker. Your eyes do that thing where you see a gold marker, right?
+moss: Doctor says it's astigmatism.
+carl: Go get 'em. And if you see your mother in court, call her "Your Honour". She fined me again last night. For the lasagne.
+
+=== cant_sail
+goose: HONK.
+moss: It says the harbour is closed to unaccompanied minors, accompanied minors, and Dave.
+goose: Honk.
+moss: Dave knows what he did.
+
+=== m01_fen
+fennimore(tired): Ah. Abernathy. Welcome to the annual field trip. This year's destination is "away".
+moss: Away where?
+fennimore: The budget didn't cover a preposition AND a noun.
+moss: Sir, is this safe?
+fennimore: It's educational. Those are different forms.
+fennimore: You'll need a permission slip signed by both of the region's major maritime employers. The insurers insist. Here.
+>> give('slip_blank')
+moss: "Amalgamated Pirates, Local 404" and "Silent Partners LLP". Sir, that's pirates and ninjas.
+fennimore: That's the private sector, Abernathy.
+moss(shock): They hate each other! Neither one will sign if the other one signs!
+fennimore: Then you'll have learned something about the private sector.
+? What if I just forge it? -> m01_fen_forge
+? What do we get for finishing? -> m01_fen_grade
+? I'd like this in writing. -> m01_fen_writing
+=== m01_fen_forge
+fennimore: Then I would have to notice, and I've used up my noticing for this term.
+>> bump('cheeky')
+-> m01_fen_end
+=== m01_fen_grade
+fennimore: A participation grade. It's worth four per cent. The other ninety-six per cent is also participation.
+-> m01_fen_end
+=== m01_fen_writing
+fennimore: It IS in writing. That's what "slip" means. As in, "I let that one slip", which is my teaching philosophy.
+-> m01_fen_end
+=== m01_fen_end
+fennimore: Take a group. School policy: nobody goes to sea alone, because then who would we interview?
+fennimore: The Vandersloot girl is outside the Fondue Hut. She's selling something. She's always selling something.
+
+=== m01_barb
+barb(smug): Moss! Perfect timing. Do you have five minutes to change your life, and forty dollars to change mine?
+moss: Barb, you're eleven.
+barb: I'm eleven with a downline. What do YOU have? A briefcase with a sandwich in it?
+moss: ...It's a legal sandwich.
+barb: I heard about your little boat thing. Pirates. Ninjas. Two enormous organisations that despise each other.
+barb: Do you know what I call that, Moss?
+moss: A tragedy?
+barb(smug): A two-sided marketplace.
+moss: I need people for the group. You'd have to help. With no commission.
+barb: Ten per cent.
+moss: Of WHAT? It's a permission slip!
+barb: Ten per cent of the slip. I'll take a corner.
+? Fine. One corner. -> m01_barb_corner
+? You can have naming rights. -> m01_barb_name
+? I'll tell your mum about the timeshares. -> m01_barb_threat
+=== m01_barb_corner
+barb: See? Everyone wins, except in the sense that I win more.
+-> m01_barb_join
+=== m01_barb_name
+barb: Vandersloot Presents: The Field Trip, A Barb Experience. I'll have hats made. You'll pay for the hats.
+>> bump('barb_named')
+-> m01_barb_join
+=== m01_barb_threat
+barb(angry): You wouldn't. Those were FRACTIONAL VACATION EXPERIENCES, and she loved hers until it sank.
+-> m01_barb_join
+=== m01_barb_join
+barb: I'm in. I throw invoices. They're sharp, and they're due.
+>> join('barb')
+barb: Who else is in the group? Please don't say Lucky.
+moss: It's a safety-conscious choice!
+barb: He's been dead FOUR TIMES THIS WEEK, Moss.
+moss: Allegedly.
+
+=== m01_lucky
+lucky: Hi Moss! Hi Barb! I'm just doing my morning safety inspection! This chairlift is a DELIGHT.
+moss: Lucky, please come out from underneath it.
+lucky: Don't worry! I tightened every bolt myself. There were eleven left over, so it's extra tight!
+barb: I'd like it noted that I said nothing.
+moss: We're going on the field trip. It's at sea. There are pirates, and ninjas, and sharks, and weather.
+lucky: Wow! Four of my favourite ways to learn!
+lucky: Will there be a buddy system? I LOVE the buddy system. I've had so many buddies. They all moved away. Quickly.
+>> join('lucky')
+moss: Just... stay close to me. Don't touch anything. Don't stand under anything.
+lucky: Moss, relax! I've got a helmet, a whistle, and a positive attitude! What could possibly—
+
+=== m01_gravy
+gravy: Hronk.
+moss: Good morning, sir. We need three permission slips notarised.
+gravy: Hronk.
+barb: What does he want?
+moss: He wants to see identification. And a sardine.
+gravy: HRONK.
+moss: Two sardines. He's raised his rates.
+? Pay him with your legal sandwich. -> m01_gravy_sandwich
+? Cite precedent. -> m01_gravy_law
+? Compliment his pouch. -> m01_gravy_pouch
+=== m01_gravy_sandwich
+moss(sad): That was my lunch. And my closing argument.
+gravy: Hronk. (He has eaten the briefcase's inner lining as well.)
+-> m01_gravy_join
+=== m01_gravy_law
+moss: In Mackerel versus The Crown, a pelican was found to have already been paid, on account of the pelican being full.
+gravy(shock): ...Hronk. (He respects this. He hates it, but he respects it.)
+-> m01_gravy_join
+=== m01_gravy_pouch
+gravy(smug): Hronk. (He keeps it natural. Moisturises. Fish oil.)
+-> m01_gravy_join
+=== m01_gravy_join
+gravy: Hronk.
+moss: He says these slips are legally binding in nine jurisdictions and one swamp. He also says he's coming with us.
+barb: Why?
+moss: He's worked it out. We're going to generate a LOT of paperwork.
+>> join('gravy')
+
+=== m01_goose
+goose: Honk.
+moss: Hello, Harbourmaster. One ship, please. Here are our notarised slips.
+goose: HONK. Honk honk. Hoooonk.
+barb: How is that thing in charge of the harbour?
+moss: It ran unopposed. Then it ran at the people who were going to oppose it.
+goose: Honk.
+moss: It says our paperwork is fine, but every vessel needs an HOA Environmental Impact Form. From Gladys Thornbush.
+lucky: Who's Gladys?
+barb: You know how some people have a garden gnome? Gladys has a WALL.
+
+=== m02_gladys
+gladys: Stop right there. Is that briefcase an approved colour?
+moss: It's brown.
+gladys: It's BEIGE-ADJACENT. I'll allow it. I have bigger problems. Look over there. What do you see?
+moss: Tents. Bicycles. Men dressed as highlighters.
+gladys(angry): The LYCRA HORDE. Two hundred cyclists. They want to come through MY gate, on MY road, two abreast, TALKING.
+moss: Is that why you built a forty-foot wall?
+gladys: The bylaws permit a decorative hedge. The bylaws do not say what the hedge is made of.
+moss: We need an Environmental Impact Form. For the harbour.
+gladys: And I need those scouts gone. They've been leaning on it. LEANING. With their SHOULDERS.
+? We'll handle it. -> m02_gladys_yes
+? Has anyone tried talking to them? -> m02_gladys_talk
+=== m02_gladys_talk
+gladys: I sent a letter. They sent back their heart rate.
+-> m02_gladys_yes
+=== m02_gladys_yes
+gladys: Briefcases at the ready. And stay off the grass. It's not grass, it's a statement.
+narrator: Left click swings your briefcase, right click spins. C dodges. Keys 1 to 4 use the party's abilities: Objection, Invoice, Volunteer Lucky, and Notarise.
+
+=== m02_watts
+watts: Small lawyer. You fought well. Your cadence was poor, but your heart was in Zone Four.
+moss: Mr. Watts, what do you actually want?
+watts: The old legends speak of a road. Smooth. Eleven kilometres. Average gradient, two per cent. It lies beyond your wall.
+barb: That's the car park. It goes to the car park.
+watts(angry): THERE IS A SEGMENT IN THAT CAR PARK.
+watts: For nine generations, or since March, my people have ridden in circles in this field. We have eaten only gels.
+? Could you ride single file? -> m02_watts_single
+? Could you just... go around? -> m02_watts_around
+? What if we signed a road-sharing agreement? -> m02_watts_share
+=== m02_watts_single
+watts(shock): ...I am going to pretend a child did not say that to me.
+-> m02_watts_war
+=== m02_watts_around
+watts: Around adds four hundred metres. My coach would weep. My coach is also me.
+-> m02_watts_war
+=== m02_watts_share
+watts: Share. The. Road. Those are our words. They're on our shirts. You would use our own shirts against us?
+>> bump('watts_share')
+-> m02_watts_war
+=== m02_watts_war
+watts: No. We ride at dawn. It is currently ten-fifteen, but we ride in several time zones.
+horde: ON YOUR LEFT! ON YOUR LEFT! ON YOUR LEFT!
+moss: They're attacking from the right.
+barb: Honestly, that's what makes them so dangerous.
+
+=== m02_siege
+gladys: They're coming! Odalys has sent over the emergency fondue!
+odalys: It's Gruyère. It's nine hundred degrees. It's the lunch special.
+moss: Is it LEGAL to drop hot cheese on cyclists?
+gladys: It's a condiment, dear. We're being generous.
+narrator: Aim with the mouse, click to lob. Lob too fast and the pot boils over. Don't let them lean on the wall.
+
+=== m02_mayor
+mayor: The heroes of the wall! Wonderful. Terrible. I've drafted a statement for both.
+moss: Mayor Fudge, we just need a ship for a school trip.
+mayor: Of course! The town has one ship. We use it for ribbon-cuttings, insurance purposes, and once, a tragic regatta.
+mayor: She's called The Depreciating Asset.
+barb(smug): I love her.
+mayor: While you're out there: if anyone asks, this town is NEUTRAL. We have no opinion on pirates. We have no opinion on ninjas.
+moss: Do you have an opinion on anything?
+mayor(tired): I had one in 2009. It polled badly.
+mayor: Oh, and there's something on the west beach. It washed up. It's... brown. It's asking for people by name. Could you look into that? Quietly?
+>> set_flag('can_sail')
+
+=== m02_goose
+goose: HONK.
+moss: It's giving us the keys.
+goose: Honk honk. Honk.
+moss: "She pulls to the left, the cannons are second-hand, and do not open the third cupboard."
+lucky: I opened the third cupboard!
+moss: Lucky, NO—
+lucky: It's fine! It's just more cupboards!
+goose: Honk.
+moss: It also says the pirates are south-west, at Local 404 Cove. We should go there first. They clock off at four.
+narrator: Walk to the end of the dock and set sail. At sea: W and S set the sails, A and D steer, click fires the side you're looking at, and G changes your flag. Flags are a suggestion.
+
+=== m03_peg
+grievance: Halt! State your grievance.
+moss: We don't have a grievance.
+grievance: Then that's a grievance. Form 2-A, Absence of Grievance. Takes six weeks.
+moss: We just need Captain Blythe to sign a permission slip.
+grievance: Captain can't sign anything for non-members. Can't even wave. Last time she waved at a non-member we had to pay him severance.
+barb: How much severance?
+grievance(angry): Don't you start.
+grievance: Up at the Union Hall. Captain Marge Blythe. Call her Captain. Or Sister. Don't call her Marge. The last man who called her Marge is now a figurehead.
+lucky: Aw, like a leader?
+grievance: No. Like on the front of the boat.
+
+=== m03_blythe
+blythe: So. Children. In my hall. On a WEEKDAY.
+moss: Captain Blythe, we'd like you to sign—
+blythe: I founded this union with nothing but a cutlass and a dental plan. Before me, piracy was chaos! No breaks! No lunch! Men plundering through their own birthdays!
+blythe: Now? Forty-hour week. Time and a half for boarding. And the plank has a HANDRAIL.
+moss: That's... actually really good.
+blythe(smug): Damn right it is. And you know who wants to take it all away?
+barb: Inflation?
+blythe(angry): NINJAS. Silent bloody Partners. Freelancers! They work NIGHTS! They work WEEKENDS! For EXPOSURE! And they're not even exposed!
+moss: If we join, will you sign?
+? We believe in the cause. -> m03_blythe_cause
+? What's the dental like? -> m03_blythe_dental
+? Is there a children's rate? -> m03_blythe_kids
+=== m03_blythe_cause
+blythe: Look at that. A tear. Someone fetch the Tear Bucket. We're allowed one an hour.
+>> like('pirate', 3)
+-> m03_blythe_go
+=== m03_blythe_dental
+blythe(smug): Two cleanings a year and all the gold you can chew.
+>> like('pirate', 2)
+-> m03_blythe_go
+=== m03_blythe_kids
+blythe: Apprentices. Half pay, full danger. It's tradition, and it's also how we afford the handrail.
+-> m03_blythe_go
+=== m03_blythe_go
+blythe: First, the practical. Three of my lads will hit you with swords. You hit them back. Then you'll go and sink some ninja ships.
+moss: Is that legal?
+blythe: It's INDUSTRIAL ACTION, lad. It's the most legal thing there is.
+
+=== m03_stubs
+stubs: Two ninja ships! Lovely work. Here's your paperwork, your card, your other card, and a hat. The hat's a deduction.
+moss: Before I sign anything... these accounts are odd. Local 404 got a huge donation last month. From "A Friend".
+stubs: We've got loads of friends.
+barb: Name one.
+stubs(sad): ...That's between me and my therapist, who is a gull.
+stubs: Look, somebody sends us money every time we have a scrap with the ninjas. We bought a second bonfire. I don't ask questions. I'm a treasurer, not a detective.
+moss: You could be a BIT of a detective.
+stubs: Captain wants you upstairs. She's got her whispering voice on. It carries for miles.
+
+=== m03_spy
+blythe: Sit. This is secret. PEG, STOP LISTENING.
+grievance: I'M ALLOWED TO LISTEN, IT'S IN MY CONTRACT.
+blythe: The ninjas are planning something. I need someone on the inside. Someone small. Someone nobody would suspect.
+barb: Say "unremarkable". Say it to his face.
+blythe: Get yourselves hired at Silent Partners. Report back to me. Then I'll sign your little slip.
+moss: You said you'd sign it NOW!
+blythe: I said "after your probation". I said it quietly, while a man was being fired out of a cannon. That's on you.
+>> bump('spy')
+moss(tired): So we have to join the ninjas. As spies. For the pirates.
+barb(smug): Moss. Think. When we get there, what do you suppose the ninjas are going to ask us to do?
+moss: Oh no.
+barb: Oh YES. Double salary.
+
+=== m04_whisper
+whisper: You have been standing next to me for eleven minutes.
+moss(shock): AAAH! Where did you—
+whisper: I was the potted fern. I was also the pot. Welcome to Silent Partners. Do you have an appointment?
+moss: No.
+whisper: Correct. We don't take appointments. If you had said yes, I'd have known you were lying, and there would be one fewer potted fern in this lobby.
+barb: Is that a threat or an interior design note?
+whisper: At this firm we don't distinguish.
+whisper: We have four openings in our Unpaid Associate programme. HR is in the Wellness Pod. Do not make eye contact with the wellness.
+
+=== m04_interview
+sam: Hiii! I'm Soft-Skills Sam! I'm in Human Resources, and also in the ceiling, historically! Shall we begin?
+sam: Question one. Where do you see yourself in five years?
+? You won't see me at all. -> m04_i1a
+? Suing you. -> m04_i1b
+? Year nine. -> m04_i1c
+=== m04_i1a
+sam: Ooooh. Chills. That's the exact answer. I'm writing it down in invisible ink, for morale.
+>> bump('interview')
+-> m04_i2
+=== m04_i1b
+sam: I love a growth mindset!
+-> m04_i2
+=== m04_i1c
+sam: So honest! We'll train that out of you.
+-> m04_i2
+=== m04_i2
+sam: Question two. A colleague takes credit for your assassination. How do you feel?
+? Proud of the team. -> m04_i2a
+? I'd raise it in the retrospective. -> m04_i2b
+? What assassination? -> m04_i2c
+=== m04_i2a
+sam: A team player! Kevin was a team player. We haven't seen Kevin since.
+-> m04_i3
+=== m04_i2b
+sam: Keep, Stop, Start. Keep the poison. Stop the monologue. Start on time. You GET it.
+>> bump('interview')
+-> m04_i3
+=== m04_i2c
+sam(smug): ...Gosh, you're good.
+>> bump('interview')
+-> m04_i3
+=== m04_i3
+sam: Last one! What's your greatest weakness?
+? I care too much. -> m04_i3a
+? Lucky. -> m04_i3b
+? I'm secretly a pirate spy. -> m04_i3c
+=== m04_i3a
+sam: Everyone says that. The wall behind you is full of people who said that.
+-> m04_i_end
+=== m04_i3b
+lucky: Hi! I'm a weakness!
+sam: And so self-aware!
+>> bump('interview')
+-> m04_i_end
+=== m04_i3c
+sam: HA! Imagine! A pirate would NEVER say that. That's so funny. You're so funny. I'm going to put "funny" and circle it.
+barb: I cannot believe that worked.
+>> bump('interview')
+>> bump('told_sam')
+-> m04_i_end
+=== m04_i_end
+if num('interview') >= 3 -> m04_i_good
+sam: You were adequate, which is our second-highest grade. Off you pop to the onboarding course!
+-> end
+=== m04_i_good
+sam: That's the best interview we've ever had! Normally people leave through the floor! Here's a signing bonus. Don't tell anyone we have bonuses.
+>> pay(80)
+>> like('ninja', 5)
+sam: Now, the onboarding course! It's all about trust, and jumping.
+
+=== m04_hush
+hush: ...
+moss: Hello?
+hush: Shhh. You are speaking to Managing Partner Hush. I bill in six-second increments. You have used four.
+moss: We'd like you to sign our permission sl—
+hush: Twelve.
+barb: Talk faster.
+moss: SignourslipPLEASE.
+hush: This firm was founded on three principles. Discretion. Precision. And a third one we do not disclose.
+hush: The pirates are loud. They want breaks. They want... names. I have not had a name since business school. "Hush" is what the librarian said.
+hush: I will sign. But first you will prove your value-add. Go to Local 404 Cove. Enter their vault. Copy their dues ledger. Return unseen.
+moss: You want us to spy on the pirates.
+hush: I want you to "circle back" to the pirates.
+barb(smug): Called it. Called it, called it, called it.
+moss(tired): We're spies for the pirates, spying on the ninjas, who want us to spy on the pirates.
+lucky: So we just have to remember which hat to wear! I like the hat one.
+
+=== m04_vault
+narrator: The Vault-ish: a hut with a padlock drawn on it in crayon.
+moss: Here's the ledger. Barb, hold the photocopier.
+barb: Why do pirates have a photocopier?
+moss: It says "Property of Silent Partners LLP". They stole it.
+barb: And why's this page say the big donations come from an account ending 0909?
+moss: Weird. That's a lot of zeroes. And nines. Copy it. Copy all of it.
+lucky: Should I be holding this wire?
+moss: Which wi—
+>> incident('Photocopier, paper tray two')
+moss(shock): LUCKYYYY!
+gravy: Hronk. (Collated and stapled.)
+barb: Colour copies, though. Very sharp.
+
+=== m04_spy
+hush: You were not seen. I know because I was there. I was the barrel.
+moss: There were nine barrels.
+hush: Yes.
+hush: This is good work. I am experiencing... approval. It is unpleasant. Take this lanyard.
+moss: And the signature?
+hush: Soon. First, a longer engagement. The pirates trust children. It is their fatal flaw. Continue to visit them. Tell me everything.
+barb: So, to be clear, you want us as DOUBLE agents.
+hush: I want you as "dual-reporting stakeholders".
+moss: Both of them promised. Both of them are lying. We have one blank permission slip, two jobs, and no salary.
+barb: Welcome to the workforce, Moss.
+narrator: You now work for both sides. What each side thinks you did depends on the flag you're flying and the lies you're telling. Suspicion fades with time. The journal keeps score.

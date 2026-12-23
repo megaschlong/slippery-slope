@@ -1,0 +1,187 @@
+# CHAPTER TWO — Conflict of Interest
+=== m05_blythe
+blythe: Well? You've been in there. What are the ninjas up to?
+moss: I...
+barb: Before he answers, is there a bonus structure?
+? The truth: they're after your dues ledger. -> m05_b_truth
+? A lie: they're planning a merger with the sea. -> m05_b_lie
+? A half-truth: mostly wellness. -> m05_b_half
+=== m05_b_truth
+blythe(angry): My LEDGER? That's got our pensions in it! And my limericks!
+>> like('pirate', 10)
+>> set_flag('blythe_knows')
+blythe: You're a good lad. Honest. It'll ruin you.
+-> m05_b_go
+=== m05_b_lie
+blythe(shock): With the... can they DO that?
+moss: They've got a letter of intent.
+blythe: From the SEA?
+barb: It was very moist.
+>> stat('lies')
+>> suspect('pirate', 10.0)
+>> like('ninja', 6)
+blythe: I'm going to need a lie-down. On the clock.
+-> m05_b_go
+=== m05_b_half
+moss: They have a foam floor. And a gong. A man cried at me, and then he validated my parking.
+blythe: Sick. That's sick. That's no way to treat a man.
+>> like('pirate', 4)
+-> m05_b_go
+=== m05_b_go
+blythe: Right. There's a ninja courier called The Billable Hour, sailing east of your town. Whatever it's carrying, I want it. Board it.
+moss: But I WORK for them. They'll recognise me.
+blythe: So wear a hat.
+narrator: Batter a ship until its hull, sails or crew are low, then get close and press F to board. Extension cords (R) shred sails; glitter ruins crews.
+
+=== m05_billable
+whisper: ...You.
+moss(shock): ...No?
+whisper: You're our intern. You're wearing a hat.
+moss: I'm a different child. I'm... Hat Boy.
+whisper: Hat Boy. I have to ask you to put the briefcase down, and I have to log this as a "stakeholder interaction".
+
+=== m05_hush
+hush: The Billable Hour was boarded. The witness reports a "Hat Boy".
+moss: Sounds dangerous.
+hush: He sounds... four foot six.
+? It was the pirates. They had hats. -> m05_h_pirates
+? It was me. I had no choice. -> m05_h_truth
+? It was Lucky. -> m05_h_lucky
+=== m05_h_pirates
+hush: They do have hats. It is, statistically, their whole thing.
+>> stat('lies')
+>> suspect('ninja', 8.0)
+-> m05_h_go
+=== m05_h_truth
+hush: I know. I was the mast.
+hush: I respect that you told me. I have deducted it from your exit interview.
+>> like('ninja', 10)
+>> set_flag('hush_knows')
+-> m05_h_go
+=== m05_h_lucky
+lucky: It was? Wow! I don't even remember that!
+hush: He doesn't blink. That boy is either a genius or a fern.
+>> incident('Disciplinary hearing (silent)')
+moss(shock): LUCKYYYY!
+hush: It was a verbal warning. I am very good at verbal.
+>> stat('lies')
+-> m05_h_go
+=== m05_h_go
+hush: We shall respond proportionally. The pirates have a pay-ship. The Collective Bargain. West of your town. Board it.
+moss: But I WORK for—
+hush: I know who you work for. Everyone does. It is on two lanyards.
+
+=== m05_bargain
+grievance: Hat Boy! I heard about you! Peg said you were taller.
+moss: You ARE Peg.
+grievance: I speak highly of myself. Now, this is a pay-ship, so you'll have to be hit with a pay-sword.
+
+=== m05_server
+narrator: The server room. Cold. Humming. On the main terminal, plugged into the only port, is a human thumb.
+lucky: Is that a real thumb?
+moss: It's a thumb drive. Shaped like a thumb.
+lucky: Then why's it warm?
+moss: Don't. Just don't. Let's look... Silent Partners payroll. Incoming transfers. Account ending 0909.
+barb(shock): That's the same account that pays the PIRATES.
+moss: Somebody's paying both sides. Every time they fight.
+barb: That's evil. That's monstrous. That's the best business model I've ever SEEN.
+>> give('usb')
+moss: We need a lawyer.
+barb: You ARE a lawyer.
+moss(sad): We need my mum.
+
+=== m05_judge
+judge: Moss. You're home before dark. What did you break?
+moss: Hypothetically. If a boy found a bank account on a thumb—
+judge: Whose thumb?
+moss: Hypothetically nobody's. Who could look up the owner?
+judge: Bank accounts out here aren't registered to people, sweetheart. They're registered to post boxes. Nine-oh-nine is Box 9, Isla Reply-All.
+moss: Thanks, Mum. Your Honour.
+judge: Have you had lunch? Are you wearing sunscreen? Are you currently employed by one or more criminal organisations?
+? Yes, no, yes. -> m05_j1
+? I'd like to plead the fifth. -> m05_j2
+? Define "criminal". -> m05_j3
+=== m05_j1
+judge: Sunscreen, Moss! Honestly!
+-> m05_j_end
+=== m05_j2
+judge: You're twelve. You can plead the second and a half.
+-> m05_j_end
+=== m05_j3
+judge(smug): That's my boy.
+-> m05_j_end
+=== m05_j_end
+judge: Be careful at the post office. Ethel once replied to an email so completely that it became an island.
+
+=== m06_ethel
+ethel: Welcome to Isla Reply-All! Oh! That's going to go to everybody, sorry.
+narrator: Somewhere, four thousand people receive a letter that says "Welcome".
+moss: We're looking for Post Box 9.
+ethel: I'd love to help, my duck, but somebody left the sorting room open and the letters have got out. They're all over the island. They're breeding.
+barb: Letters can't breed.
+ethel: Have you ever sent ONE thank-you card? Exactly. Get me the six angriest ones and I'll have a look for your box.
+
+=== m06_box
+ethel: Well, that was a lovely bit of violence. Here's Box 9. Shall I read it out? I've already read it out.
+ethel: "Dear Pirates. The ninjas called you unprofessional. Enclosed, find one (1) large sum of money. Regards, A Friend."
+ethel: "Dear Ninjas. The pirates called you... audible. Enclosed, find one (1) large sum of money. Regards, A Friend."
+moss: It's the same handwriting. It's got a little smiley face in the "o".
+barb: Every "o"?
+moss(shock): Every single "o".
+ethel: And there's the invoice! Forwarding address: "M.Y. Irreconcilable, South." That's the yacht with the famous people on it. The shouty ones.
+lucky: I love famous people! I once got hit by one's car!
+moss: Barb, what are you doing?
+barb: Nothing. Writing down the business model. For the authorities.
+
+=== m07_brock
+brock(tired): If you're here for an autograph, I've signed the napkins. If you're here for a feeling, I'm out.
+moss: Mr. Harbinger, we're looking for whoever paid for this yacht.
+brock: You'd have to ask Delphine. She does the money. I do the staring.
+narrator: Brock Harbinger stares at the sea. It is the most expensive stare in the hemisphere.
+brock: We're getting back together, you know. Third time. Or fourth. It's in the contract.
+moss: You have a contract to be in love?
+brock: Two seasons and an option for a baby.
+brock: Do you want half of this sandwich? I can't finish it. I can't finish anything. That's what my memoir's called. I didn't finish it.
+? Take the half sandwich. -> m07_b_take
+? Pat him on the arm. -> m07_b_pat
+=== m07_b_take
+>> give('cheese')
+moss: It's just bread.
+brock: Yeah. The middle went to Delphine in the second divorce.
+-> end
+=== m07_b_pat
+brock: Thanks, kid. That's the first unpaid touch I've had since spring.
+>> set_flag('brock_pal')
+-> end
+
+=== m07_delphine
+delphine: Hiiii! Are you with the Dream Children's Charity?
+moss: No.
+delphine: Are you with the lawsuit?
+moss: ...Which one?
+delphine: Then you're my new publicists! Mine quit. They said I was "a lot". I'm not a lot, I'm an AMOUNT.
+moss: Who's paying for this yacht, Ms. Dazzle?
+delphine: I'd love to tell you, but I've got a press conference in one minute, and Brock's face is doing Brock.
+delphine: If this goes well, I'll tell you everything. If it goes badly I'll release a fragrance.
+barb(smug): I'll handle the merch.
+narrator: Hit the notes with A, S, W and D (or the arrows) as they reach the coloured pads. Keep Public Opinion above zero.
+
+=== m07_stage
+delphine: Smile, darling.
+brock: This is the smile.
+delphine: That's a TOOTH, Brock.
+
+=== m07_after
+brock: Those photographers had foam fingers. And name badges that said "Fun Associate".
+moss: They were from a cruise line. Jollity Cruise Lines.
+delphine: Oh! Them! They're paying for the yacht! All we have to do is have a big public fight every time there's a naval battle, so nobody reads the news.
+moss: You're a DISTRACTION?
+delphine(smug): Professionally.
+brock: I thought we were in love.
+delphine: We ARE, sweetie, that's why the invoice says "authentic".
+moss: So Jollity pays the pirates to fight ninjas. And the ninjas to fight pirates. And you to be louder than all of it.
+barb: Vertical integration. I've got goosebumps.
+moss: But WHY? What does a cruise line want with a war?
+narrator: On the horizon, both horizons, cannons.
+gravy(shock): HRONK.
+moss: What do you mean, "both of them, at the same time, all of it"?

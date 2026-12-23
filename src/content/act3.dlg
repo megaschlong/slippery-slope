@@ -1,0 +1,458 @@
+# CHAPTERS THREE TO FIVE
+=== m08_mayor
+mayor: It's war! Both sides have declared it! On EACH OTHER! In MY shipping lane!
+moss: Mayor Fudge, listen. A cruise line is paying for both sides.
+mayor: That's a wonderful theory, and I'm going to put it in the Theory Drawer. Meanwhile: islands!
+mayor: Whoever owns the islands collects the dues. The pirates have some. The ninjas have some. We have... this one.
+moss: You want us to conquer things.
+mayor: I want you to "annex with enthusiasm". Start with Lost Luggage Key and Fort Passive-Aggressive. Put our flag up three times and it's ours. That's the law. I checked. It's a very short law.
+barb: And who gets the dues?
+mayor: The town.
+barb: And who IS the town, legally speaking? As a share structure?
+mayor: What an odd question. I'd have to look for the certificates.
+barb(smug): Take your time.
+narrator: Sail up to a contested island and choose RAID. Beat the guards, then stand by each pole to raise the flag. You may keep the island or give it to either faction, and everyone will remember which.
+
+=== m08_carousel
+carousel: You have breached my walls. They were mostly wheelie cases, but it was still a breach.
+moss: Your Majesty, how long have you been here?
+carousel: I was told to wait at Belt Four. That was nineteen years ago. I have a kingdom now, a beard, and a currency based on tiny shampoos.
+carousel: Rule us kindly, briefcase boy. You alone carry your luggage by HAND.
+lucky: Look! My old suitcase! It's still ticking!
+moss: Lucky, why would a suitcase be ti—
+>> incident('Own luggage, unattended')
+moss(shock): LUCKYYYY!
+carousel(sad): He was unattended. The announcements warned us. They warned us every ten minutes.
+carousel: One thing. The men who paid the ninjas to hold this island wore pink scarves, and could not stop smiling. My people found it upsetting.
+
+=== m08_major
+major: I'm not surrendering. I just think you should have the fort. If that's what you want. I'm not upset.
+moss: You sound upset.
+major: I'm FINE. It's literally my name.
+major: No, take the big flagpole. I wasn't using it. I only polished it every morning for eleven years.
+barb: Major, did a cruise line ever contact you?
+major: They offered to turn my fort into a "swim-up tactical bar". I said I'd think about it. That means no. Nobody ever knows that that means no.
+moss: They're buying the islands. That's what the war's for. Get everyone too broke to say no.
+major: They bank at Skull Rock. The theme park. Not that anyone asked me.
+
+=== m09_norm
+norm: Ahoy and welcome to Skull Rock, you must be this tall to be menaced, no refunds, please kill me.
+moss: Are you alright?
+norm: I've worked here for sixteen years. I've got a hook. I've got a real hand UNDER the hook. They won't let me take off the hook.
+moss: We need to see the accounts.
+norm: Can't help non-guests. But if you were to ride the Plank Experience, you'd be a guest, and guests can ask me anything. It's how I get talked to.
+
+=== m09_ledger
+narrator: Behind the plaster skull: a counting room, a cheese plate, and one enormous pink ledger.
+moss: Two columns. "Pirates". "Ninjas". Same cheque book. And a third column.
+barb: What's the third one say?
+moss(shock): "Slippery Slope Town Shares. Seller pending."
+barb: Huh.
+moss: Someone in our town is selling the TOWN to them?
+barb: Gosh. Awful. Who would do that. Anyway, we should go.
+lucky: Barb, you're sweating!
+barb(angry): It's a TROPICAL CLIMATE, LUCKY.
+narrator: Outside, a horn plays "da-da-da-DAAA" in a cheerful key. A courier has seen you, and is casting off.
+
+=== m09_mint
+narrator: The courier is a single man in a pink scarf, steering with one hand and waving with the other. He has not stopped waving since he saw you.
+moss: Give us the letter.
+narrator: "I'd LOVE to!" he says, and draws a sword shaped like a pineapple.
+
+=== m09_crumb
+crumb: Come closer, child. Closer. Not that close. I crumble.
+moss: Old Crumb, do you recognise this handwriting?
+crumb: Smiley faces in the "o"s... aye. I was given, once, with a card in that hand. "Hope this finds you well! — Skip."
+moss: Skip who?
+crumb: Merriweather. Cruise director. I was his mother's cake. He didn't even look at me. He said "ooh, lovely", and there was NOTHING behind the eyes.
+crumb: He doesn't want your islands, boy. He wants them the SAME. One long buffet, with a wristband.
+lucky: That sounds kind of nice!
+crumb(angry): There is no exit on a wristband, helmet child. You have to CUT it.
+barb: Well! That was depressing, and it smelled of rum. I have a thing. In town. A brief thing. Don't follow me.
+
+=== m10_mayor
+mayor: Citizens! The brave children have uncovered a plot! Moss, show them the ledger!
+moss: Jollity Cruise Lines paid for the war. They're buying up every island. And someone here has been selling them shares in the town!
+gladys(shock): Who?!
+odalys: WHO?
+fennimore: Do I have to ask as well?
+moss: The seller's signed right here. It says... "B. Vandersloot, Founder and Chief Everything Officer".
+narrator: Silence. A single ski falls off a roof.
+moss(sad): ...Barb?
+barb: Okay. OKAY. Everyone's going to feel a lot of feelings, so let me get ahead of the narrative.
+barb: The town was issued as shares in 1974. Nobody claimed them. They were in a biscuit tin. I claimed them. That's called INITIATIVE.
+moss: You sold our HOME.
+barb(angry): I sold forty-nine per cent of it! I was going to buy it back when it dipped! That's what a dip is FOR, Moss!
+barb: I don't have to take this from a group project.
+>> leave('barb')
+mayor: She's gone up the chairlift! She's got the biscuit tin!
+gravy: Hronk.
+moss: No. I'll go. She's my... she's in my group.
+
+=== m10_barb
+barb: Don't come any closer. I've got a biscuit tin and nothing to lose. I've got SOME things to lose. I've got a list.
+moss: Why, Barb?
+barb: You've got a mum who's a judge. Lucky's got... whatever Lucky's got. What've I got? A mother who pays me in EXPOSURE.
+barb: Skip said I was "going places". Nobody's ever said I was going places. They just say "go away". Which IS places, but it isn't the SAME.
+? You're the best salesperson I've ever met. -> m10_b1
+? You could have told us. -> m10_b2
+? I'm suing you. -> m10_b3
+=== m10_b1
+barb: ...Say it again, but into my phone.
+>> set_flag('barb_soft')
+-> m10_b_end
+=== m10_b2
+barb: And say what? "Hi, I had a feeling, does anyone want to buy it?"
+>> set_flag('barb_soft')
+-> m10_b_end
+=== m10_b3
+barb(smug): THERE he is. There's my guy.
+-> m10_b_end
+=== m10_b_end
+barb: There's a clause. Any shareholder vote can be settled by the ancient method.
+moss: Arbitration?
+barb: PLANK. I had one put in. It was on sale.
+
+=== m10_after
+barb(sad): I'm fine. Snow broke my fall. And a rock. The snow was on the rock.
+moss: Give me the tin, Barb.
+barb: Here. Fifty-one per cent. It's enough to stop him. I kept fifty-one. I ALWAYS keep fifty-one, Moss. I'm not a monster, I'm a majority shareholder.
+moss: You could've led with that.
+barb: And ruin the drama? ...I'm sorry. I'm only going to say it once, and it's copyrighted.
+? Apology accepted. -> m10_yes
+? You're on probation. -> m10_prob
+=== m10_yes
+barb: Good. I'd have invoiced you for the silence.
+-> m10_join
+=== m10_prob
+barb: Fair. What's the dental like?
+-> m10_join
+=== m10_join
+>> join('barb')
+lucky: YAY! The group's back together! Group hug! Come here! Mind the edge!
+>> incident('Group hug, altitude')
+moss(shock): LUCKYYYY!
+barb: He'll be at the beach by tomorrow with a sandwich. You know he will.
+moss(tired): Yeah. I know.
+
+=== m11_death
+lucky: Moss! Barb! Gravy! Look what I found! I made us all something!
+moss: What is it?
+lucky: Friendship helmets! One each! I've been saving up. I had to die nine or ten times for the loyalty card.
+barb: These are... actually really well made.
+lucky: I put your names in! In case you get lost! I'm always the one who gets lost, and you always wait, so...
+moss: Lucky, that's really nice.
+lucky: It's just a helmet! Oh, hang on, I left mine on the rock. I'll be right ba—
+narrator: It is a very small wave.
+>> incident('A very small wave')
+>> set_gone(true)
+moss: Luck— heh. Okay. LUCKYYY! ...There. Alright. Let's go.
+narrator: Nobody files the report. Gravy looks at the water for a while.
+moss: He'll catch up. He always catches up.
+barb: Yeah. Obviously.
+>> tune('sad')
+
+=== m11_carl
+carl: You're quiet, champ.
+moss: Lucky didn't come back.
+carl: He will. Kid's like a boomerang. A boomerang that explodes.
+moss: He's always back by now, Dad. Someone turns round and he's just... there, eating something. And nobody says anything. I never even said anything.
+carl: What would you say?
+moss(sad): I don't know. "Hi".
+carl: ...Go and check the chairlift. He loves that awful chairlift.
+
+=== m11_wait
+narrator: The chairlift goes round. Every chair is empty. Eleven spare bolts sit on the ground in a neat little row.
+moss(sad): He lined them up.
+barb: I looked at the school. And the vending machine. I bought something from B7, in case. It just... came out.
+gravy(sad): Hronk.
+moss: No, Gravy. We're not closing the file.
+
+=== m11_judge
+judge: Come here. ...There. Take as long as you like. Court's in recess.
+moss: Mum. How do you appeal a death?
+judge: You don't, love. Nobody does. It's the one thing that's final.
+moss: But his never WERE final. He's died {deaths} times. Somebody was approving it. Somebody was processing the paperwork.
+judge(shock): ...Oh, that's good. That's very good, Moss.
+judge: There's a department. I've only seen the letterhead. Ask P.A.R.K.E.R. It's towed things from there.
+
+=== m11_parker
+parker: GREETINGS, PEDESTRIAN. YOU ARE STANDING. THIS WILL BE NOTED.
+moss: P.A.R.K.E.R., where do you tow things when they've left... permanently?
+parker: ITEM: LINDQVIST, L. TOWED {deaths} TIMES. DESTINATION: MOUNT DEDUCTIBLE. SOUTH. DEPARTMENT OF CLAIMS.
+parker: ALWAYS RETURNED WITHIN ONE BUSINESS HOUR. EXCEPT TODAY.
+moss: Why not today?
+parker: STATUS: "FINAL NOTICE. CLAIMANT HAS EXCEEDED LIMIT."
+parker: QUERY. THE SMALL HELMETED UNIT ALWAYS WAVED AT ME. NO ONE WAVES AT PARKING ENFORCEMENT. IS THERE A FORM FOR THIS FEELING?
+moss(sad): No, P.A.R.K.E.R. That one's just free.
+parker: UNACCEPTABLE. GO AND GET HIM. I HAVE VALIDATED YOUR PARKING. FOREVER.
+
+=== m12_window
+fineprint: Number six. ...Number six. ...Is there a number six?
+moss: I'm number four thousand and eleven.
+fineprint: Then you'll be a while. I am Mortimer Fineprint, Senior Adjuster, Department of Claims. How may I decline you?
+moss: You've got my friend. Lucky Lindqvist. I'm appealing.
+fineprint: Lindqvist. Yes. {deaths} claims. In one childhood. The average is one, sir. Per LIFE. That's rather the premise.
+fineprint: He reached his limit. We cut him off.
+moss(angry): He's a PERSON!
+fineprint: He is a cabinet. He's THAT cabinet. To appeal, submit Form 9. In septuplicate. The copies are around the volcano. We're between filing systems.
+barb: And if we get all seven?
+fineprint: Nobody has ever got all seven. I'd have had to stand up.
+
+=== m12_trial
+fineprint: Seven copies. Initialled. ...Notarised.
+gravy(smug): Hronk.
+fineprint(tired): Very well. In the matter of Lindqvist versus Everything. How does the claimant explain {deaths} deaths?
+? He was helping. Every single time. -> m12_t1a
+? The last one was "{lastdeath}". Does that sound like his fault? -> m12_t1b
+? I'd like to see YOUR paperwork. -> m12_t1c
+=== m12_t1a
+moss: He tightened bolts nobody asked him to. He tested things so we didn't have to. He held the metal thing!
+fineprint: I'll note "recklessly considerate".
+>> bump('trial')
+-> m12_t2
+=== m12_t1b
+fineprint: It sounds like it happened in the Caribbean. We have a separate drawer for that.
+-> m12_t2
+=== m12_t1c
+fineprint(shock): I beg your pardon?
+moss: Your records. If you processed all of his claims, you'll have a file for each one. Closed. Signed.
+fineprint: That is... a very rude question to ask a department.
+>> bump('trial', 2)
+-> m12_t2
+=== m12_t2
+fineprint: And why should this office make an exception for one accident-prone child?
+? Because we never said thank you. -> m12_t2a
+? Because he comes back. That's what he DOES. -> m12_t2b
+? Because every report is still OPEN. -> m12_t2c
+=== m12_t2a
+barb: He made me a helmet. It's got my name in it. He spelled it right. NOBODY spells it right.
+narrator: Someone in the queue sniffles. The queue has been there since 1961.
+>> bump('trial')
+-> m12_t3
+=== m12_t2b
+moss: He comes back, and he never once complained, and we never once asked him where he went.
+fineprint: He came here. He'd bring biscuits. He asked how my DAY was.
+>> bump('trial')
+-> m12_t3
+=== m12_t2c
+moss: Every incident report needs a cause, a witness, and a CLOSING SIGNATURE. I'm the witness. I never signed one. I was always too busy shouting.
+fineprint(shock): ...Not one?
+moss: Not. One.
+>> bump('trial', 2)
+-> m12_t3
+=== m12_t3
+fineprint: Then all of those deaths are, technically, PENDING.
+moss: You can't have reached a limit if nothing's ever been approved!
+fineprint(angry): I have worked here for three hundred years, and I will not be out-filed by a boy with a SANDWICH in his BRIEFCASE.
+moss: Is that your closing argument?
+fineprint: No. My closing argument is a very long, very thin sword.
+
+=== m12_verdict
+fineprint: ...I haven't fallen off anything in centuries. It was brisk.
+if num('trial') >= 3 -> m12_v_good
+fineprint: Your argument was a shambles, but the paperwork IS unfinished, and I'm bound by it.
+-> m12_v_end
+=== m12_v_good
+fineprint: And the argument was sound. That's the worst part. I shall have to tell the others that somebody READ something.
+>> pay(150)
+-> m12_v_end
+=== m12_v_end
+fineprint: Claim reopened. All {deaths} of them. As long as they remain unsigned, he's nobody's problem but yours.
+narrator: A drawer slides open. It is full of helmets. Someone is asleep at the bottom, with a biscuit.
+lucky: Oh! Hi Moss! Hi Barb! Hi Gravy! Is it lunch?
+>> set_gone(false)
+moss(sad): ...Hi, Lucky.
+lucky: You've never said "hi" before!
+moss: I know.
+barb(tired): I've got something in my eye. It's an asset. Nobody look at me.
+gravy: Hronk.
+moss: No, Gravy, we do NOT need a signature. We are never, ever signing that.
+lucky: Mr. Fineprint, thanks for having me! Hey, is this lever load-bearing?
+>> incident('Lever, load-bearing')
+fineprint(shock): LUCKYYYY!
+fineprint: ...Good heavens. It just comes OUT of you, doesn't it?
+moss(smug): Pending.
+narrator: From the crater's edge you can see the whole sea. It is full of pink sails.
+
+=== m13_blythe
+blythe: Pink sails on every horizon! They're handing out LEAFLETS! "Your island is getting an UPGRADE!"
+moss: Captain, look at this ledger. Column one. That's you.
+blythe: "Pirates, provocation of, monthly." ...That's our bonfire money. That's our HANDRAIL.
+blythe(sad): I took their coin. I took the BOSS'S COIN. My old mum would've keelhauled herself.
+? You didn't know. -> m13_b1
+? You didn't ask. -> m13_b2
+=== m13_b1
+blythe: A good steward always knows. Tell me what you need.
+>> like('pirate', 6)
+-> m13_b_go
+=== m13_b2
+blythe: ...No. I didn't. That's going in the minutes. In red.
+>> like('pirate', 3)
+-> m13_b_go
+=== m13_b_go
+moss: I need you to sit down with the ninjas.
+blythe(angry): I would rather eat my own boots.
+barb: With a mediator, snacks, and a per diem.
+blythe: ...What sort of snacks?
+
+=== m13_hush
+hush: You have brought me a book. It is pink. I dislike it already.
+moss: Column two.
+hush: "Ninjas, vanity of." ...I see. We were not "strategically retained".
+hush(sad): We were the entertainment.
+barb: If it helps, you were expensive.
+hush: It does help. A little.
+hush: There is a noise outside. A steel drum. At a PLACE OF BUSINESS.
+
+=== m13_ethel
+ethel: One meeting invitation, to every pirate and every ninja in the sea? Ooh. I've been training my whole life for this.
+moss: Can you do it?
+ethel(smug): Stand back. I'm going to use the button.
+narrator: She presses it. The sky darkens with envelopes. A gull is promoted to regional manager.
+ethel: There. Nine thousand invitations. Six thousand have already replied "please remove me from this list" to everybody. They'll be FURIOUS. They'll all come.
+
+=== m13_summit
+mayor: Welcome to the Slippery Slope Peace Summit. There are name tags. Please stop stabbing the name tags.
+blythe: I've nothing to say to a man who won't tell me his lunch hour.
+hush: I do not have a lunch hour. I have a lunch. No one has seen it.
+moss(angry): OBJECTION!
+narrator: The room goes quiet. Even the ninjas, who were already quiet, go quieter.
+moss: You've been fighting for years over whether it's better to be loud or to be sneaky. And the whole time, a man with very white teeth has been paying you to not look at HIM.
+moss: He's not a pirate. He's not a ninja. He's a CRUISE DIRECTOR. If he wins, there's no mutiny, no shadows, no overtime. Just limbo. Forever. With a wristband.
+blythe(shock): ...No overtime?
+hush(shock): ...No shadows?
+crumb: No EXIT.
+fennimore: No field trips, one assumes. ...I'm not saying that to stop you.
+blythe: One fight. Together. But we're not friends.
+hush: We are "aligned".
+lucky: So can you sign the permission slip now?
+blythe: AFTER.
+hush: After.
+moss(tired): I hate it here.
+
+=== m14_upsell
+narrator: The deck is spotless. The deck is smiling. A coordinator in pink steps forward and offers you a wristband.
+moss: No thank you.
+narrator: He offers it again. His eyes do not change. Behind him, someone starts a conga line and cannot stop it.
+
+=== m14_sight
+narrator: It fills the horizon. Eleven decks. Four waterslides. A sound system you can feel in your fillings.
+lucky: Wow. It's got a rock-climbing wall!
+barb: It's got its own POSTCODE. Moss, I need you to know I nearly signed for that.
+moss: Everyone ready? Pirates on the left. Ninjas on the... where are the ninjas?
+hush: Behind you.
+moss(shock): AAAH!
+hush: Good. Morale is important.
+narrator: Sail up alongside the S.S. Mandatory Fun and board her.
+
+=== m15_pool
+narrator: Four thousand guests look up from four thousand identical cocktails.
+moss: Um. Hello. My name's Moss Abernathy. I'd like to read you page forty-one of your waiver.
+moss: "Guests may disembark at any time, provided they ask." Did ANYONE tell you that?
+narrator: A man in the shallow end lowers his foam noodle. He has a long grey beard. He's been here since a long weekend in 1998.
+narrator: "We can... ASK?" he whispers.
+moss: You can ASK.
+narrator: It spreads round the pool like a warm patch.
+lucky: I found the lifeboats! They're this lever, I th—
+>> incident('Waterslide, reversed')
+moss(shock): LUCKYYYY!
+
+=== m15_karaoke
+skip: Ha ha HA! Looks like we've got some PARTY POOPERS, folks! You know what we do with party poopers? KARAOKE!
+moss: What happens if we lose?
+skip: Nobody loses, buddy! You just keep SINGING!
+delphine: Did someone say microphone? I swam here. In heels.
+narrator: Hit the notes. Turn the crowd.
+
+=== m15_waivers
+narrator: The purser's office. Four hundred thousand signed waivers, alphabetised, and a shredder marked "FOR EMERGENCIES ONLY, SMILE".
+barb: Wait. Do you know what this mailing list is WORTH?
+moss: Barb.
+barb(sad): I'm just going to hold them for a second.
+moss: BARB.
+barb: Goodbye, my darlings. ...There. That's the most expensive noise I've ever made.
+gravy: Hronk. (He has eaten A through F.)
+
+=== m15_beaten
+skip(tired): Ha... ha. Okay. Wow. Great energy. I can't feel my face. I haven't felt it since orientation.
+moss: It's over, Mr. Merriweather. You can stop smiling.
+skip(shock): I... don't know how.
+skip: You think I LIKE this? I was a history teacher! I came on for a WEEKEND! In 2003! Someone gave me a whistle, and nobody ever told me to stop!
+lucky: Have you tried saying "I'd like to go home, please"?
+skip(sad): ...I'd like to go home, please.
+narrator: And his face, very slowly, with a sound like a wet balloon, comes down.
+moss: You still paid for a war.
+skip: It was in the ENTERTAINMENT BUDGET.
+moss: You can tell that to my mum.
+narrator: At the bow, two leaders are waiting. They're holding pens.
+
+=== m15_choice
+blythe: Well, lad. A deal's a deal. There's your signature. I dotted the "i" with an anchor.
+>> give('slip_pirate')
+hush: And mine. It is there. Tilt it.
+>> give('slip_ninja')
+moss(shock): We did it. We actually got both. We can go on the field trip.
+barb: Moss. This WAS the field trip.
+blythe: One thing left. The islands. No Jollity, no war. So who runs them?
+hush: You have worked for everyone. You have lied to everyone. You are the most qualified person here.
+? The pirates. Everybody deserves a lunch break. -> e_pirates
+? The ninjas. Everybody deserves some quiet. -> e_ninjas
+? Nobody's boss. The islands run themselves, and pay dues to the town. -> e_town
+? Both of you. In one office. Forever. -> e_both
+? The goose. -> e_goose | q_done('s_goose')
+? Barb. -> e_barb | flag_on('barb_soft')
+=== e_pirates
+blythe(shock): You mean it? Dental for EVERYONE?
+hush: I would like it minuted that I am seething.
+narrator: The islands unionise by teatime. The tide goes on strike on Tuesday, and wins.
+moss: And the ninjas?
+narrator: The ninjas are given weekends off. Nobody knows what they do with them. A lot of hobby shops report being tidied.
+>> like('pirate', 40)
+>> ending('pirates')
+=== e_ninjas
+hush: You will not regret this. If you do, you will not know why.
+blythe: Betrayed! By a child! With a BRIEFCASE! ...Can we keep the handrail?
+hush: You may keep the handrail.
+narrator: The islands become very quiet, and unnervingly well organised. Everyone's parcels arrive a day before they order them.
+>> like('ninja', 40)
+>> ending('ninjas')
+=== e_town
+mayor: You're giving them to US? But we'll have to have OPINIONS!
+narrator: The Slippery Slope Archipelago is founded that evening, with a constitution written on the back of a fondue menu. Article One is "Mind the step".
+>> like('town', 40)
+>> ending('town')
+=== e_both
+blythe: With HIM?
+hush: With HER?
+moss: Open plan.
+narrator: The merged organisation is called Amalgamated Silence. It has a gong AND a bonfire. In the third week somebody microwaves a fish, and it is the closest the sea ever comes to total war.
+narrator: They're married within the year. They tell everyone it's for tax reasons.
+>> ending('both')
+=== e_goose
+goose(smug): Honk.
+moss: It accepts.
+hush: ...I have waited all my life for a leader who cannot be reasoned with.
+blythe: It bit me. It bit me and I RESPECT it.
+narrator: Thus begins the Honk Dynasty: four centuries of peace, order, and wet lawns.
+>> ending('goose')
+=== e_barb
+barb(shock): Me? But I'm... I'm a KNOWN RISK.
+moss: You kept fifty-one per cent. You always do. And you know every trick, because you invented most of them.
+barb(sad): Nobody's ever given me something I didn't invoice for.
+narrator: She runs it brilliantly. The islands turn a profit, share it out, and nobody ever finds out how. There are hats. Everyone pays for the hats.
+>> ending('barb')
+
+=== epilogue
+fennimore: Permission slips. Signed. By both. ...I honestly never expected to see these again. Or you.
+moss: So can we go on the trip?
+fennimore: The deadline was Tuesday.
+moss(tired): What day is it?
+fennimore: Day {day}. ...I'll put "participated".
+barb: We ended a WAR.
+fennimore: Four per cent, Miss Vandersloot. Don't spend it all at once.
+lucky: Best. Field trip. EVER. Same again next year?
+moss: Lucky, there's a sign behind you that says—
+>> incident('Graduation')
+moss(shock): LUCKYYYYY!
+narrator: Incident report number {deaths}. Status: pending.
