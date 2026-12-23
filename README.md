@@ -7,14 +7,69 @@ Caribbean, four schoolchildren (one is a pelican) and one permission slip.
 
 This is an original game with its own characters, town, story, art and music.
 
-## Play
+![Moss duels the pirate captain on deck](docs/screenshots/duel.png)
+
+## Play on Windows
+
+1. Download the Windows zip from the
+   [latest release](https://github.com/megaschlong/slippery-slope/releases/latest).
+2. Unzip the whole folder and double-click `SlipperySlope.exe`. Nothing else is needed.
+
+Windows may warn about an unknown publisher, because the game is not signed. Choose **More info**,
+then **Run anyway**. It needs 64-bit Windows 10 or 11 and a graphics card with Vulkan or Direct3D 12.
+
+## Build and install on Linux
+
+You need git, a graphics card with working Vulkan drivers, and **Godot 4.8** or a later 4.x. None
+of this needs root.
+
+**1. Get Godot.** Use your distribution's package if `godot --version` says 4.8 or later.
+Otherwise use the official download, which is a single file:
 
 ```
-./play.sh
+curl -LO https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_linux.x86_64.zip
+unzip Godot_v4.8-stable_linux.x86_64.zip -d ~/.local/bin
+ln -s Godot_v4.8-stable_linux.x86_64 ~/.local/bin/godot
 ```
 
-Needs [Godot](https://godotengine.org) 4.8 or newer and a Vulkan graphics card. No root, no
-downloads. The first start takes a little longer while Godot builds its cache.
+**2. Build and install the game.**
+
+```
+git clone https://github.com/megaschlong/slippery-slope.git
+cd slippery-slope
+./install.sh
+```
+
+This takes under a minute and installs under `~/.local`. Start the game from your applications
+menu, or with `slippery-slope`. If that command is not found, `~/.local/bin` is not on your `PATH`:
+use `~/.local/bin/slippery-slope`.
+
+| | |
+|---|---|
+| Godot is somewhere else | `GODOT=/path/to/godot ./install.sh` |
+| Install somewhere else | `PREFIX=/some/folder ./install.sh` |
+| Update | `git pull && ./install.sh` |
+| Uninstall | `./install.sh --remove` (keeps saved games) |
+| Play without installing | `./play.sh` |
+
+Saved games are in `~/.local/share/godot/app_userdata/Slippery Slope`.
+
+### Stand-alone builds
+
+A stand-alone build runs on computers without Godot. It needs Godot's export templates (a 1.3 GB
+download), once:
+
+```
+curl -LO https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_export_templates.tpz
+unzip Godot_v4.8-stable_export_templates.tpz
+mkdir -p ~/.local/share/godot/export_templates
+mv templates ~/.local/share/godot/export_templates/4.8.stable
+```
+
+Then `tools/build.sh linux` or `tools/build.sh windows` puts a finished package in `build/`. The
+templates must match your Godot version exactly.
+
+## Controls
 
 | | |
 |---|---|
@@ -32,7 +87,12 @@ Difficulty and graphics are under Settings.
 
 - [How it was designed and built](docs/DESIGN.md)
 - [How to add quests and dialogue](docs/WRITING.md)
-- Fonts: Bangers, Nunito and Courier Prime, under the SIL Open Font License (`fonts/*-OFL.txt`).
-  Everything else was made for this game.
+
+## Licence
+
+The game, including its art, writing, music and code, is under the
+[BSD 3-Clause licence](LICENSE). The fonts (Bangers, Nunito and Courier Prime) are not: they are
+under the SIL Open Font License, in `fonts/*-OFL.txt`. Packaged builds also contain the Godot
+engine, whose notices are included in their `licences` folder.
 
 Created in [T3 Code](https://t3.codes).

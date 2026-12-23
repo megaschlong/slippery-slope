@@ -16,6 +16,13 @@ func _ready() -> void:
 	for a in OS.get_cmdline_user_args(): if a.begins_with("test"): var d: Node = load("res://tools/driver.gd").new(); d.arg = a; add_child(d); return
 	to_title()
 
+## Runs on every way out of the game. The sailing scene waits outside the tree while the party
+## is ashore, so nothing else would free it, and the renderer must outlive every mesh.
+func _exit_tree() -> void:
+	if is_instance_valid(sea) and not sea.is_inside_tree(): sea.free()
+	sea = null; G.main = null
+	Actor._cache.clear(); Mats._c.clear()
+
 func captures() -> bool: return mode in ["land", "sea"] and not ui.busy()
 
 func apply_cfg() -> void:

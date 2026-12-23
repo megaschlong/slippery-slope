@@ -4,11 +4,11 @@ extends Node
 ##   -- testshot=NAME   set up one situation, save tools/out/NAME.png and quit
 var arg := ""
 var seen := {}
-var log_t := 0.0
+var out := OS.get_environment("SLOPE_OUT") if OS.has_environment("SLOPE_OUT") else ProjectSettings.globalize_path("res://tools/out")
 
 func _ready() -> void:
 	G.test = true; G.slot = 9; process_mode = Node.PROCESS_MODE_ALWAYS; Engine.max_fps = 0
-	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path("res://tools/out"))
+	DirAccess.make_dir_recursive_absolute(out)
 	await get_tree().process_frame
 	if arg.begins_with("testwatch"): await _watch(); return
 	if arg.begins_with("testbot="): await _bot(arg.get_slice("=", 1)); get_tree().quit(); return
@@ -174,7 +174,7 @@ func _shot(n: String) -> void:
 				"credits": m.ui.credits()
 			await _wait(0.8)
 	await RenderingServer.frame_post_draw
-	get_viewport().get_texture().get_image().save_png("res://tools/out/%s.png" % n); print("shot ", n, " fps ", Engine.get_frames_per_second())
+	get_viewport().get_texture().get_image().save_png("%s/%s.png" % [out, n]); print("shot ", n, " fps ", Engine.get_frames_per_second())
 
 # ---------------------------------------------------------------- bots that use only the normal controls
 func _tap(a: String) -> void: var e := InputEventAction.new(); e.action = a; e.pressed = true; Input.parse_input_event(e); await get_tree().process_frame; e = InputEventAction.new(); e.action = a; Input.parse_input_event(e)
@@ -282,4 +282,4 @@ func _watch() -> void:
 		await _wait(1.0); await RenderingServer.frame_post_draw
 		var l: Land = G.main.land
 		print("watch %d mode=%s talking=%s quest=%s stage=%d pos=%s" % [i, G.main.mode, G.main.ui.dlg.running, Q.tracked, Q.active.get(Q.tracked, -1), l.player.global_position.snapped(Vector3.ONE * 0.1) if l and l.player else Vector3.ZERO])
-		if i % 4 == 3: get_viewport().get_texture().get_image().save_png("res://tools/out/watch_%02d.png" % i)
+		if i % 4 == 3: get_viewport().get_texture().get_image().save_png("%s/watch_%02d.png" % [out, i])
