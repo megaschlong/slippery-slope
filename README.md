@@ -5,8 +5,6 @@
 *Ninjas vs pirates vs paperwork.* A cartoon open-sea adventure about a ski town that slid into the
 Caribbean, four schoolchildren (one is a pelican) and one permission slip.
 
-This is an original game with its own characters, town, story, art and music.
-
 ![Moss duels the pirate captain on deck](docs/screenshots/duel.png)
 
 ## Play on Windows

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Synthesize every sound in the game: original music, effects and gibberish voices.
+"""Synthesize every sound in the game: music, effects and gibberish voices.
 Needs numpy and ffmpeg. Usage: tools/make_audio.py [name-filter]"""
 import os, subprocess, sys, pathlib
 from concurrent.futures import ProcessPoolExecutor

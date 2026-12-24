@@ -1,9 +1,5 @@
 # Slippery Slope: design notes
 
-An original game. Its town, characters, jokes, art, levels and music were made for it. It takes
-broad genre ideas (open-sea trading and raiding, party adventure, crude small-town satire) and
-no material from any existing show or game.
-
 ## Five approaches considered
 
 1. **Open sea plus on-foot islands (chosen).** Sail, trade, fight and spy between hand-laid
@@ -29,7 +25,7 @@ no material from any existing show or game.
 
 ## How it is built
 
-Godot 4.8, GDScript. Nothing is a downloaded model, texture or recording: meshes are built in code
+Godot 4.8, GDScript. Meshes are built in code
 (`src/world/mesh_kit.gd`), looks come from the shaders in `shaders/`, and `tools/make_audio.py`
 synthesises all music, effects and gibberish voices. Only the fonts come from elsewhere; their
 licences are in `fonts/`.
