@@ -1,0 +1,27 @@
+# Used by "tools/build.sh flatpak", which puts the finished Linux build next to a copy of this
+# file. Nothing is compiled here.
+id: ca.ministryofinternet.SlipperySlope
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+command: slippery-slope
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --socket=pulseaudio
+  # Graphics card and gamepads. Older Flatpak versions cannot allow gamepads alone.
+  - --device=all
+modules:
+  - name: slippery-slope
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 game/slippery-slope /app/bin/slippery-slope
+      - install -Dm644 game/LICENSE.txt -t /app/share/licenses/$FLATPAK_ID/
+      - install -Dm644 game/licences/* -t /app/share/licenses/$FLATPAK_ID/
+      - install -Dm644 icon.svg /app/share/icons/hicolor/scalable/apps/$FLATPAK_ID.svg
+      - install -Dm644 $FLATPAK_ID.desktop -t /app/share/applications/
+      - install -Dm644 $FLATPAK_ID.metainfo.xml -t /app/share/metainfo/
+    sources:
+      - type: dir
+        path: files

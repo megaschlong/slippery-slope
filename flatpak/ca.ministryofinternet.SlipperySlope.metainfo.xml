@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>ca.ministryofinternet.SlipperySlope</id>
+  <name>Slippery Slope</name>
+  <summary>Ninjas vs pirates vs paperwork</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>BSD-3-Clause AND OFL-1.1 AND MIT</project_license>
+  <developer id="ca.ministryofinternet">
+    <name>megaschlong</name>
+  </developer>
+  <description>
+    <p>
+      A cartoon open-sea adventure about a ski town that slid into the Caribbean, four
+      schoolchildren (one is a pelican) and one permission slip.
+    </p>
+    <p>
+      Sail, trade, duel and spy for the pirates and the ninjas at the same time, and try not to let
+      either side read the paperwork. 15 main quests, 16 side quests, 8 treasure maps and 6 endings.
+    </p>
+  </description>
+  <launchable type="desktop-id">ca.ministryofinternet.SlipperySlope.desktop</launchable>
+  <url type="homepage">https://www.ministryofinternet.ca/sloppy-pirates</url>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://www.ministryofinternet.ca/sloppy-pirates/title.webp</image>
+      <caption>The town of Slippery Slope, seen from the sea</caption>
+    </screenshot>
+  </screenshots>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>gamepad</control>
+  </supports>
+  <content_rating type="oars-1.1">
+    <content_attribute id="violence-cartoon">moderate</content_attribute>
+    <content_attribute id="language-profanity">mild</content_attribute>
+    <content_attribute id="language-humor">moderate</content_attribute>
+    <content_attribute id="drugs-alcohol">mild</content_attribute>
+  </content_rating>
+  <releases>
+    <release version="1.0.0" date="2026-12-23"/>
+  </releases>
+</component>

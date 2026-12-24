@@ -11,12 +11,25 @@ This is an original game with its own characters, town, story, art and music.
 
 ## Play on Windows
 
-1. Download the Windows zip from the
+1. Download the Windows zip from
+   [www.ministryofinternet.ca/sloppy-pirates](https://www.ministryofinternet.ca/sloppy-pirates) or the
    [latest release](https://github.com/megaschlong/slippery-slope/releases/latest).
 2. Unzip the whole folder and double-click `SlipperySlope.exe`. Nothing else is needed.
 
 Windows may warn about an unknown publisher, because the game is not signed. Choose **More info**,
 then **Run anyway**. It needs 64-bit Windows 10 or 11 and a graphics card with Vulkan or Direct3D 12.
+
+## Play on Linux
+
+1. Download the Flatpak from [www.ministryofinternet.ca/sloppy-pirates](https://www.ministryofinternet.ca/sloppy-pirates).
+2. Install and start it. Flatpak fetches what else it needs from Flathub the first time:
+
+```
+flatpak install --user slippery-slope-1.0.0-x86_64.flatpak
+flatpak run ca.ministryofinternet.SlipperySlope
+```
+
+It keeps its saved games in `~/.var/app/ca.ministryofinternet.SlipperySlope/data/godot/app_userdata/Slippery Slope`.
 
 ## Build and install on Linux
 
@@ -66,8 +79,13 @@ mkdir -p ~/.local/share/godot/export_templates
 mv templates ~/.local/share/godot/export_templates/4.8.stable
 ```
 
-Then `tools/build.sh linux` or `tools/build.sh windows` puts a finished package in `build/`. The
-templates must match your Godot version exactly.
+Then `tools/build.sh linux`, `tools/build.sh windows` or `tools/build.sh flatpak` puts a finished
+package in `build/`. The templates must match your Godot version exactly. The Flatpak also needs
+Flatpak's own tools, once:
+
+```
+flatpak install --user flathub org.flatpak.Builder org.freedesktop.{Platform,Sdk}//26.08
+```
 
 ## Controls
 

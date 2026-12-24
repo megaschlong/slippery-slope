@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Slippery Slope
+Comment=Ninjas vs pirates vs paperwork
+Exec=slippery-slope
+Icon=ca.ministryofinternet.SlipperySlope
+Terminal=false
+StartupWMClass=Slippery Slope
+Categories=Game;AdventureGame;
