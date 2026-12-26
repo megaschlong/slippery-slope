@@ -7,8 +7,9 @@ sdk: org.freedesktop.Sdk
 command: slippery-slope
 finish-args:
   - --share=ipc
-  - --socket=wayland
-  - --socket=fallback-x11
+  # X11 only, also on Wayland desktops (through XWayland). With Wayland, Godot 4.8 sometimes keeps
+  # running after the game is closed: https://github.com/godotengine/godot/issues/123059
+  - --socket=x11
   - --socket=pulseaudio
   # Graphics card and gamepads. Older Flatpak versions cannot allow gamepads alone.
   - --device=all

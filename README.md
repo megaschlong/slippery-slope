@@ -23,7 +23,7 @@ then **Run anyway**. It needs 64-bit Windows 10 or 11 and a graphics card with V
 2. Install and start it. Flatpak fetches what else it needs from Flathub the first time:
 
 ```
-flatpak install --user slippery-slope-1.0.0-x86_64.flatpak
+flatpak install --user slippery-slope-1.0.1-x86_64.flatpak
 flatpak run ca.ministryofinternet.SlipperySlope
 ```
 

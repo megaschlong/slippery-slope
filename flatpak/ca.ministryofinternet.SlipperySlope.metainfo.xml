@@ -38,6 +38,11 @@
     <content_attribute id="drugs-alcohol">mild</content_attribute>
   </content_rating>
   <releases>
+    <release version="1.0.1" date="2026-12-26">
+      <description>
+        <p>Fixes the game sometimes still running in the background after you closed it.</p>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-12-23"/>
   </releases>
 </component>
